@@ -1,0 +1,13 @@
+machine,node_gpu,dataset,version,mismatches,predictions,cpu_accuracy
+maple,NVIDIA GeForce GTX 1080 Ti,small,cuda-global,0,160,85.0
+maple,NVIDIA GeForce GTX 1080 Ti,small,cuda-shared,0,160,85.0
+maple,NVIDIA GeForce GTX 1080 Ti,small,cuda-warp,0,160,85.0
+maple,NVIDIA GeForce GTX 1080 Ti,small,cuda-warp_shared,0,160,85.0
+maple,NVIDIA GeForce GTX 1080 Ti,medium,cuda-global,0,740,27.57
+maple,NVIDIA GeForce GTX 1080 Ti,medium,cuda-shared,0,740,27.57
+maple,NVIDIA GeForce GTX 1080 Ti,medium,cuda-warp,0,740,27.57
+maple,NVIDIA GeForce GTX 1080 Ti,medium,cuda-warp_shared,0,740,27.57
+maple,NVIDIA GeForce GTX 1080 Ti,large,cuda-global,0,3436,99.48
+maple,NVIDIA GeForce GTX 1080 Ti,large,cuda-shared,0,3436,99.48
+maple,NVIDIA GeForce GTX 1080 Ti,large,cuda-warp,0,3436,99.48
+maple,NVIDIA GeForce GTX 1080 Ti,large,cuda-warp_shared,0,3436,99.48

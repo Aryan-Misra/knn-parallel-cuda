@@ -1,0 +1,668 @@
+RUN version=mpi-multinode dataset=small workers=1 rep=1 nodes=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 8 ms CPU time for MPI with 1 processes. Accuracy was 85.00%
+RUN version=mpi-multinode dataset=small workers=1 rep=2 nodes=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 8 ms CPU time for MPI with 1 processes. Accuracy was 85.00%
+RUN version=mpi-multinode dataset=small workers=1 rep=3 nodes=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 8 ms CPU time for MPI with 1 processes. Accuracy was 85.00%
+RUN version=mpi-1node dataset=small workers=1 rep=1 nodes=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 8 ms CPU time for MPI with 1 processes. Accuracy was 85.00%
+RUN version=mpi-1node dataset=small workers=1 rep=2 nodes=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 8 ms CPU time for MPI with 1 processes. Accuracy was 85.00%
+RUN version=mpi-1node dataset=small workers=1 rep=3 nodes=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 8 ms CPU time for MPI with 1 processes. Accuracy was 85.00%
+RUN version=mpi-multinode dataset=small workers=2 rep=1 nodes=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 13 ms CPU time for MPI with 2 processes. Accuracy was 85.00%
+RUN version=mpi-multinode dataset=small workers=2 rep=2 nodes=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 13 ms CPU time for MPI with 2 processes. Accuracy was 85.00%
+RUN version=mpi-multinode dataset=small workers=2 rep=3 nodes=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 13 ms CPU time for MPI with 2 processes. Accuracy was 85.00%
+RUN version=mpi-1node dataset=small workers=2 rep=1 nodes=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 11 ms CPU time for MPI with 2 processes. Accuracy was 85.00%
+RUN version=mpi-1node dataset=small workers=2 rep=2 nodes=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 10 ms CPU time for MPI with 2 processes. Accuracy was 85.00%
+RUN version=mpi-1node dataset=small workers=2 rep=3 nodes=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 2 ms CPU time for MPI with 2 processes. Accuracy was 85.00%
+RUN version=mpi-multinode dataset=small workers=4 rep=1 nodes=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 108 ms CPU time for MPI with 4 processes. Accuracy was 85.00%
+RUN version=mpi-multinode dataset=small workers=4 rep=2 nodes=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 29 ms CPU time for MPI with 4 processes. Accuracy was 85.00%
+RUN version=mpi-multinode dataset=small workers=4 rep=3 nodes=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 17 ms CPU time for MPI with 4 processes. Accuracy was 85.00%
+RUN version=mpi-1node dataset=small workers=4 rep=1 nodes=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 1 ms CPU time for MPI with 4 processes. Accuracy was 85.00%
+RUN version=mpi-1node dataset=small workers=4 rep=2 nodes=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 1 ms CPU time for MPI with 4 processes. Accuracy was 85.00%
+RUN version=mpi-1node dataset=small workers=4 rep=3 nodes=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 9 ms CPU time for MPI with 4 processes. Accuracy was 85.00%
+RUN version=mpi-multinode dataset=small workers=8 rep=1 nodes=3
+--------------------------------------------------------------------------
+An ORTE daemon has unexpectedly failed after launch and before
+communicating back to mpirun. This could be caused by a number
+of factors, including an inability to create a connection back
+to mpirun due to a lack of common network interfaces and/or no
+route found between them. Please check network connectivity
+(including firewalls and network routing requirements).
+--------------------------------------------------------------------------
+RUN version=mpi-multinode dataset=small workers=8 rep=2 nodes=3
+--------------------------------------------------------------------------
+An ORTE daemon has unexpectedly failed after launch and before
+communicating back to mpirun. This could be caused by a number
+of factors, including an inability to create a connection back
+to mpirun due to a lack of common network interfaces and/or no
+route found between them. Please check network connectivity
+(including firewalls and network routing requirements).
+--------------------------------------------------------------------------
+RUN version=mpi-multinode dataset=small workers=8 rep=3 nodes=3
+--------------------------------------------------------------------------
+An ORTE daemon has unexpectedly failed after launch and before
+communicating back to mpirun. This could be caused by a number
+of factors, including an inability to create a connection back
+to mpirun due to a lack of common network interfaces and/or no
+route found between them. Please check network connectivity
+(including firewalls and network routing requirements).
+--------------------------------------------------------------------------
+RUN version=mpi-1node dataset=small workers=8 rep=1 nodes=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 4 ms CPU time for MPI with 8 processes. Accuracy was 85.00%
+RUN version=mpi-1node dataset=small workers=8 rep=2 nodes=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 1 ms CPU time for MPI with 8 processes. Accuracy was 85.00%
+RUN version=mpi-1node dataset=small workers=8 rep=3 nodes=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 28 ms CPU time for MPI with 8 processes. Accuracy was 85.00%
+RUN version=mpi-multinode dataset=small workers=16 rep=1 nodes=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 33 ms CPU time for MPI with 16 processes. Accuracy was 85.00%
+RUN version=mpi-multinode dataset=small workers=16 rep=2 nodes=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 4 ms CPU time for MPI with 16 processes. Accuracy was 85.00%
+RUN version=mpi-multinode dataset=small workers=16 rep=3 nodes=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 12 ms CPU time for MPI with 16 processes. Accuracy was 85.00%
+RUN version=mpi-1node dataset=small workers=16 rep=1 nodes=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 4 ms CPU time for MPI with 16 processes. Accuracy was 85.00%
+RUN version=mpi-1node dataset=small workers=16 rep=2 nodes=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 9 ms CPU time for MPI with 16 processes. Accuracy was 85.00%
+RUN version=mpi-1node dataset=small workers=16 rep=3 nodes=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 18 ms CPU time for MPI with 16 processes. Accuracy was 85.00%
+RUN version=mpi-multinode dataset=small workers=32 rep=1 nodes=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 37 ms CPU time for MPI with 32 processes. Accuracy was 85.00%
+RUN version=mpi-multinode dataset=small workers=32 rep=2 nodes=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 20 ms CPU time for MPI with 32 processes. Accuracy was 85.00%
+RUN version=mpi-multinode dataset=small workers=32 rep=3 nodes=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 9 ms CPU time for MPI with 32 processes. Accuracy was 85.00%
+RUN version=mpi-multinode dataset=small workers=64 rep=1 nodes=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 0 ms CPU time for MPI with 64 processes. Accuracy was 85.00%
+RUN version=mpi-multinode dataset=small workers=64 rep=2 nodes=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 5 ms CPU time for MPI with 64 processes. Accuracy was 85.00%
+RUN version=mpi-multinode dataset=small workers=64 rep=3 nodes=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 1 ms CPU time for MPI with 64 processes. Accuracy was 85.00%
+RUN version=mpi-multinode dataset=small workers=128 rep=1 nodes=5
+The 3-NN classifier for 160 test instances and 1184 train instances required 6 ms CPU time for MPI with 128 processes. Accuracy was 85.00%
+RUN version=mpi-multinode dataset=small workers=128 rep=2 nodes=5
+The 3-NN classifier for 160 test instances and 1184 train instances required 8 ms CPU time for MPI with 128 processes. Accuracy was 85.00%
+RUN version=mpi-multinode dataset=small workers=128 rep=3 nodes=5
+The 3-NN classifier for 160 test instances and 1184 train instances required 8 ms CPU time for MPI with 128 processes. Accuracy was 85.00%
+RUN version=mpi-multinode dataset=medium workers=1 rep=1 nodes=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 380 ms CPU time for MPI with 1 processes. Accuracy was 27.57%
+RUN version=mpi-multinode dataset=medium workers=1 rep=2 nodes=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 380 ms CPU time for MPI with 1 processes. Accuracy was 27.57%
+RUN version=mpi-multinode dataset=medium workers=1 rep=3 nodes=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 380 ms CPU time for MPI with 1 processes. Accuracy was 27.57%
+RUN version=mpi-1node dataset=medium workers=1 rep=1 nodes=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 383 ms CPU time for MPI with 1 processes. Accuracy was 27.57%
+RUN version=mpi-1node dataset=medium workers=1 rep=2 nodes=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 383 ms CPU time for MPI with 1 processes. Accuracy was 27.57%
+RUN version=mpi-1node dataset=medium workers=1 rep=3 nodes=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 380 ms CPU time for MPI with 1 processes. Accuracy was 27.57%
+RUN version=mpi-multinode dataset=medium workers=2 rep=1 nodes=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 214 ms CPU time for MPI with 2 processes. Accuracy was 27.57%
+RUN version=mpi-multinode dataset=medium workers=2 rep=2 nodes=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 192 ms CPU time for MPI with 2 processes. Accuracy was 27.57%
+RUN version=mpi-multinode dataset=medium workers=2 rep=3 nodes=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 193 ms CPU time for MPI with 2 processes. Accuracy was 27.57%
+RUN version=mpi-1node dataset=medium workers=2 rep=1 nodes=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 193 ms CPU time for MPI with 2 processes. Accuracy was 27.57%
+RUN version=mpi-1node dataset=medium workers=2 rep=2 nodes=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 193 ms CPU time for MPI with 2 processes. Accuracy was 27.57%
+RUN version=mpi-1node dataset=medium workers=2 rep=3 nodes=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 191 ms CPU time for MPI with 2 processes. Accuracy was 27.57%
+RUN version=mpi-multinode dataset=medium workers=4 rep=1 nodes=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 543 ms CPU time for MPI with 4 processes. Accuracy was 27.57%
+RUN version=mpi-multinode dataset=medium workers=4 rep=2 nodes=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 114 ms CPU time for MPI with 4 processes. Accuracy was 27.57%
+RUN version=mpi-multinode dataset=medium workers=4 rep=3 nodes=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 111 ms CPU time for MPI with 4 processes. Accuracy was 27.57%
+RUN version=mpi-1node dataset=medium workers=4 rep=1 nodes=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 98 ms CPU time for MPI with 4 processes. Accuracy was 27.57%
+RUN version=mpi-1node dataset=medium workers=4 rep=2 nodes=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 98 ms CPU time for MPI with 4 processes. Accuracy was 27.57%
+RUN version=mpi-1node dataset=medium workers=4 rep=3 nodes=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 97 ms CPU time for MPI with 4 processes. Accuracy was 27.57%
+RUN version=mpi-multinode dataset=medium workers=8 rep=1 nodes=4
+--------------------------------------------------------------------------
+An ORTE daemon has unexpectedly failed after launch and before
+communicating back to mpirun. This could be caused by a number
+of factors, including an inability to create a connection back
+to mpirun due to a lack of common network interfaces and/or no
+route found between them. Please check network connectivity
+(including firewalls and network routing requirements).
+--------------------------------------------------------------------------
+RUN version=mpi-multinode dataset=medium workers=8 rep=2 nodes=4
+--------------------------------------------------------------------------
+An ORTE daemon has unexpectedly failed after launch and before
+communicating back to mpirun. This could be caused by a number
+of factors, including an inability to create a connection back
+to mpirun due to a lack of common network interfaces and/or no
+route found between them. Please check network connectivity
+(including firewalls and network routing requirements).
+--------------------------------------------------------------------------
+RUN version=mpi-multinode dataset=medium workers=8 rep=3 nodes=4
+--------------------------------------------------------------------------
+ORTE has lost communication with a remote daemon.
+
+  HNP daemon   : [[45067,0],0] on node athena314
+  Remote daemon: [[45067,0],1] on node athena315
+
+This is usually due to either a failure of the TCP network
+connection to the node, or possibly an internal failure of
+the daemon itself. We cannot recover from this failure, and
+therefore will terminate the job.
+--------------------------------------------------------------------------
+RUN version=mpi-1node dataset=medium workers=8 rep=1 nodes=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 56 ms CPU time for MPI with 8 processes. Accuracy was 27.57%
+RUN version=mpi-1node dataset=medium workers=8 rep=2 nodes=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 51 ms CPU time for MPI with 8 processes. Accuracy was 27.57%
+RUN version=mpi-1node dataset=medium workers=8 rep=3 nodes=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 55 ms CPU time for MPI with 8 processes. Accuracy was 27.57%
+RUN version=mpi-multinode dataset=medium workers=16 rep=1 nodes=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 78 ms CPU time for MPI with 16 processes. Accuracy was 27.57%
+RUN version=mpi-multinode dataset=medium workers=16 rep=2 nodes=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 67 ms CPU time for MPI with 16 processes. Accuracy was 27.57%
+RUN version=mpi-multinode dataset=medium workers=16 rep=3 nodes=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 72 ms CPU time for MPI with 16 processes. Accuracy was 27.57%
+RUN version=mpi-1node dataset=medium workers=16 rep=1 nodes=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 49 ms CPU time for MPI with 16 processes. Accuracy was 27.57%
+RUN version=mpi-1node dataset=medium workers=16 rep=2 nodes=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 42 ms CPU time for MPI with 16 processes. Accuracy was 27.57%
+RUN version=mpi-1node dataset=medium workers=16 rep=3 nodes=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 30 ms CPU time for MPI with 16 processes. Accuracy was 27.57%
+RUN version=mpi-multinode dataset=medium workers=32 rep=1 nodes=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 84 ms CPU time for MPI with 32 processes. Accuracy was 27.57%
+RUN version=mpi-multinode dataset=medium workers=32 rep=2 nodes=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 43 ms CPU time for MPI with 32 processes. Accuracy was 27.57%
+RUN version=mpi-multinode dataset=medium workers=32 rep=3 nodes=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 32 ms CPU time for MPI with 32 processes. Accuracy was 27.57%
+RUN version=mpi-multinode dataset=medium workers=64 rep=1 nodes=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 25 ms CPU time for MPI with 64 processes. Accuracy was 27.57%
+RUN version=mpi-multinode dataset=medium workers=64 rep=2 nodes=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 26 ms CPU time for MPI with 64 processes. Accuracy was 27.57%
+RUN version=mpi-multinode dataset=medium workers=64 rep=3 nodes=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 49 ms CPU time for MPI with 64 processes. Accuracy was 27.57%
+RUN version=mpi-multinode dataset=medium workers=128 rep=1 nodes=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 48 ms CPU time for MPI with 128 processes. Accuracy was 27.57%
+RUN version=mpi-multinode dataset=medium workers=128 rep=2 nodes=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 46 ms CPU time for MPI with 128 processes. Accuracy was 27.57%
+RUN version=mpi-multinode dataset=medium workers=128 rep=3 nodes=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 36 ms CPU time for MPI with 128 processes. Accuracy was 27.57%
+RUN version=mpi-multinode dataset=large workers=1 rep=1 nodes=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 7366 ms CPU time for MPI with 1 processes. Accuracy was 99.48%
+RUN version=mpi-multinode dataset=large workers=1 rep=2 nodes=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 7354 ms CPU time for MPI with 1 processes. Accuracy was 99.48%
+RUN version=mpi-multinode dataset=large workers=1 rep=3 nodes=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 7400 ms CPU time for MPI with 1 processes. Accuracy was 99.48%
+RUN version=mpi-1node dataset=large workers=1 rep=1 nodes=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 7410 ms CPU time for MPI with 1 processes. Accuracy was 99.48%
+RUN version=mpi-1node dataset=large workers=1 rep=2 nodes=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 7446 ms CPU time for MPI with 1 processes. Accuracy was 99.48%
+RUN version=mpi-1node dataset=large workers=1 rep=3 nodes=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 7363 ms CPU time for MPI with 1 processes. Accuracy was 99.48%
+RUN version=mpi-multinode dataset=large workers=2 rep=1 nodes=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 3713 ms CPU time for MPI with 2 processes. Accuracy was 99.48%
+RUN version=mpi-multinode dataset=large workers=2 rep=2 nodes=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 3700 ms CPU time for MPI with 2 processes. Accuracy was 99.48%
+RUN version=mpi-multinode dataset=large workers=2 rep=3 nodes=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 3695 ms CPU time for MPI with 2 processes. Accuracy was 99.48%
+RUN version=mpi-1node dataset=large workers=2 rep=1 nodes=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 3718 ms CPU time for MPI with 2 processes. Accuracy was 99.48%
+RUN version=mpi-1node dataset=large workers=2 rep=2 nodes=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 3714 ms CPU time for MPI with 2 processes. Accuracy was 99.48%
+RUN version=mpi-1node dataset=large workers=2 rep=3 nodes=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 3720 ms CPU time for MPI with 2 processes. Accuracy was 99.48%
+RUN version=mpi-multinode dataset=large workers=4 rep=1 nodes=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 2688 ms CPU time for MPI with 4 processes. Accuracy was 99.48%
+RUN version=mpi-multinode dataset=large workers=4 rep=2 nodes=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 1944 ms CPU time for MPI with 4 processes. Accuracy was 99.48%
+RUN version=mpi-multinode dataset=large workers=4 rep=3 nodes=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 2749 ms CPU time for MPI with 4 processes. Accuracy was 99.48%
+RUN version=mpi-1node dataset=large workers=4 rep=1 nodes=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 1873 ms CPU time for MPI with 4 processes. Accuracy was 99.48%
+RUN version=mpi-1node dataset=large workers=4 rep=2 nodes=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 1862 ms CPU time for MPI with 4 processes. Accuracy was 99.48%
+RUN version=mpi-1node dataset=large workers=4 rep=3 nodes=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 1883 ms CPU time for MPI with 4 processes. Accuracy was 99.48%
+RUN version=mpi-multinode dataset=large workers=8 rep=1 nodes=2
+--------------------------------------------------------------------------
+An ORTE daemon has unexpectedly failed after launch and before
+communicating back to mpirun. This could be caused by a number
+of factors, including an inability to create a connection back
+to mpirun due to a lack of common network interfaces and/or no
+route found between them. Please check network connectivity
+(including firewalls and network routing requirements).
+--------------------------------------------------------------------------
+RUN version=mpi-multinode dataset=large workers=8 rep=2 nodes=2
+--------------------------------------------------------------------------
+An ORTE daemon has unexpectedly failed after launch and before
+communicating back to mpirun. This could be caused by a number
+of factors, including an inability to create a connection back
+to mpirun due to a lack of common network interfaces and/or no
+route found between them. Please check network connectivity
+(including firewalls and network routing requirements).
+--------------------------------------------------------------------------
+RUN version=mpi-multinode dataset=large workers=8 rep=3 nodes=2
+--------------------------------------------------------------------------
+An ORTE daemon has unexpectedly failed after launch and before
+communicating back to mpirun. This could be caused by a number
+of factors, including an inability to create a connection back
+to mpirun due to a lack of common network interfaces and/or no
+route found between them. Please check network connectivity
+(including firewalls and network routing requirements).
+--------------------------------------------------------------------------
+RUN version=mpi-1node dataset=large workers=8 rep=1 nodes=1
+[athena323:3539639:0:3539639]    ib_iface.c:787  Assertion `gid->global.interface_id != 0' failed
+==== backtrace (tid:3539639) ====
+ 0  /lib64/libucs.so.0(ucs_handle_error+0x2e4) [0x7f05e5ee0e44]
+ 1  /lib64/libucs.so.0(ucs_fatal_error_message+0xbc) [0x7f05e5ee0ffc]
+ 2  /lib64/libucs.so.0(ucs_fatal_error_format+0x111) [0x7f05e5ee1121]
+ 3  /lib64/ucx/libuct_ib.so.0(uct_ib_iface_fill_ah_attr_from_gid_lid+0x1c0) [0x7f05e5e2a670]
+ 4  /lib64/ucx/libuct_ib.so.0(uct_ib_iface_fill_ah_attr_from_addr+0x65) [0x7f05e5e2a6e5]
+ 5  /lib64/ucx/libuct_ib.so.0(uct_ud_mlx5_iface_get_av+0x5a) [0x7f05e5e70a7a]
+ 6  /lib64/ucx/libuct_ib.so.0(+0x67bc4) [0x7f05e5e70bc4]
+ 7  /lib64/ucx/libuct_ib.so.0(uct_ud_iface_cep_get_peer_address+0x1b) [0x7f05e5e5ea0b]
+ 8  /lib64/ucx/libuct_ib.so.0(uct_ud_iface_cep_get_ep+0x95) [0x7f05e5e5ed15]
+ 9  /lib64/ucx/libuct_ib.so.0(uct_ud_ep_process_rx+0x368) [0x7f05e5e63948]
+10  /lib64/ucx/libuct_ib.so.0(+0x67d67) [0x7f05e5e70d67]
+11  /lib64/libucs.so.0(+0x18ae7) [0x7f05e5ed0ae7]
+12  /lib64/libucp.so.0(ucp_worker_progress+0x2a) [0x7f05e5fb423a]
+13  /opt/openmpi-4.1.8/lib/libopen-pal.so.40(opal_progress+0x2c) [0x7f05e837f77c]
+14  /opt/openmpi-4.1.8/lib/libmpi.so.40(ompi_mpi_init+0xa32) [0x7f05e8bbf1d2]
+15  /opt/openmpi-4.1.8/lib/libmpi.so.40(MPI_Init+0x5e) [0x7f05e8b5536e]
+16  ./mpi() [0x403f38]
+17  /lib64/libc.so.6(+0x29590) [0x7f05e8429590]
+18  /lib64/libc.so.6(__libc_start_main+0x80) [0x7f05e8429640]
+19  ./mpi() [0x403555]
+=================================
+[athena323:3539639] *** Process received signal ***
+[athena323:3539639] Signal: Aborted (6)
+[athena323:3539639] Signal code:  (-6)
+[athena323:3539639] [ 0] /lib64/libc.so.6(+0x3e6f0)[0x7f05e843e6f0]
+[athena323:3539639] [ 1] /lib64/libc.so.6(+0x8b94c)[0x7f05e848b94c]
+[athena323:3539639] [ 2] /lib64/libc.so.6(raise+0x16)[0x7f05e843e646]
+[athena323:3539639] [ 3] /lib64/libc.so.6(abort+0xd3)[0x7f05e84287f3]
+[athena323:3539639] [ 4] /lib64/libucs.so.0(+0x29001)[0x7f05e5ee1001]
+[athena323:3539639] [ 5] /lib64/libucs.so.0(ucs_fatal_error_format+0x111)[0x7f05e5ee1121]
+[athena323:3539639] [ 6] /lib64/ucx/libuct_ib.so.0(uct_ib_iface_fill_ah_attr_from_gid_lid+0x1c0)[0x7f05e5e2a670]
+[athena323:3539639] [ 7] /lib64/ucx/libuct_ib.so.0(uct_ib_iface_fill_ah_attr_from_addr+0x65)[0x7f05e5e2a6e5]
+[athena323:3539639] [ 8] /lib64/ucx/libuct_ib.so.0(uct_ud_mlx5_iface_get_av+0x5a)[0x7f05e5e70a7a]
+[athena323:3539639] [ 9] /lib64/ucx/libuct_ib.so.0(+0x67bc4)[0x7f05e5e70bc4]
+[athena323:3539639] [10] /lib64/ucx/libuct_ib.so.0(uct_ud_iface_cep_get_peer_address+0x1b)[0x7f05e5e5ea0b]
+[athena323:3539639] [11] /lib64/ucx/libuct_ib.so.0(uct_ud_iface_cep_get_ep+0x95)[0x7f05e5e5ed15]
+[athena323:3539639] [12] /lib64/ucx/libuct_ib.so.0(uct_ud_ep_process_rx+0x368)[0x7f05e5e63948]
+[athena323:3539639] [13] /lib64/ucx/libuct_ib.so.0(+0x67d67)[0x7f05e5e70d67]
+[athena323:3539639] [14] /lib64/libucs.so.0(+0x18ae7)[0x7f05e5ed0ae7]
+[athena323:3539639] [15] /lib64/libucp.so.0(ucp_worker_progress+0x2a)[0x7f05e5fb423a]
+[athena323:3539639] [16] /opt/openmpi-4.1.8/lib/libopen-pal.so.40(opal_progress+0x2c)[0x7f05e837f77c]
+[athena323:3539639] [17] /opt/openmpi-4.1.8/lib/libmpi.so.40(ompi_mpi_init+0xa32)[0x7f05e8bbf1d2]
+[athena323:3539639] [18] /opt/openmpi-4.1.8/lib/libmpi.so.40(MPI_Init+0x5e)[0x7f05e8b5536e]
+[athena323:3539639] [19] ./mpi[0x403f38]
+[athena323:3539639] [20] /lib64/libc.so.6(+0x29590)[0x7f05e8429590]
+[athena323:3539639] [21] /lib64/libc.so.6(__libc_start_main+0x80)[0x7f05e8429640]
+[athena323:3539639] [22] ./mpi[0x403555]
+[athena323:3539639] *** End of error message ***
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 7 with PID 3539639 on node athena323 exited on signal 6 (Aborted).
+--------------------------------------------------------------------------
+RUN version=mpi-1node dataset=large workers=8 rep=2 nodes=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 956 ms CPU time for MPI with 8 processes. Accuracy was 99.48%
+RUN version=mpi-1node dataset=large workers=8 rep=3 nodes=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 939 ms CPU time for MPI with 8 processes. Accuracy was 99.48%
+RUN version=mpi-multinode dataset=large workers=16 rep=1 nodes=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 503 ms CPU time for MPI with 16 processes. Accuracy was 99.48%
+RUN version=mpi-multinode dataset=large workers=16 rep=2 nodes=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 688 ms CPU time for MPI with 16 processes. Accuracy was 99.48%
+RUN version=mpi-multinode dataset=large workers=16 rep=3 nodes=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 564 ms CPU time for MPI with 16 processes. Accuracy was 99.48%
+RUN version=mpi-1node dataset=large workers=16 rep=1 nodes=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 502 ms CPU time for MPI with 16 processes. Accuracy was 99.48%
+RUN version=mpi-1node dataset=large workers=16 rep=2 nodes=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 828 ms CPU time for MPI with 16 processes. Accuracy was 99.48%
+RUN version=mpi-1node dataset=large workers=16 rep=3 nodes=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 504 ms CPU time for MPI with 16 processes. Accuracy was 99.48%
+RUN version=mpi-multinode dataset=large workers=32 rep=1 nodes=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 350 ms CPU time for MPI with 32 processes. Accuracy was 99.48%
+RUN version=mpi-multinode dataset=large workers=32 rep=2 nodes=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 279 ms CPU time for MPI with 32 processes. Accuracy was 99.48%
+RUN version=mpi-multinode dataset=large workers=32 rep=3 nodes=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 288 ms CPU time for MPI with 32 processes. Accuracy was 99.48%
+RUN version=mpi-multinode dataset=large workers=64 rep=1 nodes=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 153 ms CPU time for MPI with 64 processes. Accuracy was 99.48%
+RUN version=mpi-multinode dataset=large workers=64 rep=2 nodes=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 349 ms CPU time for MPI with 64 processes. Accuracy was 99.48%
+RUN version=mpi-multinode dataset=large workers=64 rep=3 nodes=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 253 ms CPU time for MPI with 64 processes. Accuracy was 99.48%
+RUN version=mpi-multinode dataset=large workers=128 rep=1 nodes=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 114 ms CPU time for MPI with 128 processes. Accuracy was 99.48%
+RUN version=mpi-multinode dataset=large workers=128 rep=2 nodes=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 80 ms CPU time for MPI with 128 processes. Accuracy was 99.48%
+RUN version=mpi-multinode dataset=large workers=128 rep=3 nodes=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 117 ms CPU time for MPI with 128 processes. Accuracy was 99.48%
+RUN version=threaded dataset=small workers=4 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 3 ms CPU time for threaded with 4 threads. Accuracy was 85.00%
+RUN version=threaded dataset=small workers=4 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 3 ms CPU time for threaded with 4 threads. Accuracy was 85.00%
+RUN version=threaded dataset=small workers=4 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 3 ms CPU time for threaded with 4 threads. Accuracy was 85.00%
+RUN version=threaded dataset=small workers=1 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 9 ms CPU time for threaded with 1 threads. Accuracy was 85.00%
+RUN version=threaded dataset=small workers=1 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 8 ms CPU time for threaded with 1 threads. Accuracy was 85.00%
+RUN version=threaded dataset=small workers=1 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 8 ms CPU time for threaded with 1 threads. Accuracy was 85.00%
+RUN version=openmp dataset=small workers=1 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 8 ms CPU time for OpenMP. Accuracy was 85.00%
+RUN version=openmp dataset=small workers=1 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 8 ms CPU time for OpenMP. Accuracy was 85.00%
+RUN version=openmp dataset=small workers=1 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 8 ms CPU time for OpenMP. Accuracy was 85.00%
+RUN version=threaded dataset=small workers=2 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 5 ms CPU time for threaded with 2 threads. Accuracy was 85.00%
+RUN version=threaded dataset=small workers=2 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 4 ms CPU time for threaded with 2 threads. Accuracy was 85.00%
+RUN version=threaded dataset=small workers=2 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 5 ms CPU time for threaded with 2 threads. Accuracy was 85.00%
+RUN version=openmp dataset=small workers=2 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 2 ms CPU time for OpenMP. Accuracy was 85.00%
+RUN version=openmp dataset=small workers=2 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 2 ms CPU time for OpenMP. Accuracy was 85.00%
+RUN version=openmp dataset=small workers=2 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 2 ms CPU time for OpenMP. Accuracy was 85.00%
+RUN version=threaded dataset=small workers=4 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 1 ms CPU time for threaded with 4 threads. Accuracy was 85.00%
+RUN version=threaded dataset=small workers=4 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 1 ms CPU time for threaded with 4 threads. Accuracy was 85.00%
+RUN version=threaded dataset=small workers=4 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 1 ms CPU time for threaded with 4 threads. Accuracy was 85.00%
+RUN version=openmp dataset=small workers=4 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 1 ms CPU time for OpenMP. Accuracy was 85.00%
+RUN version=openmp dataset=small workers=4 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 5 ms CPU time for OpenMP. Accuracy was 85.00%
+RUN version=openmp dataset=small workers=4 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 1 ms CPU time for OpenMP. Accuracy was 85.00%
+RUN version=threaded dataset=small workers=8 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 2 ms CPU time for threaded with 8 threads. Accuracy was 85.00%
+RUN version=threaded dataset=small workers=8 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 2 ms CPU time for threaded with 8 threads. Accuracy was 85.00%
+RUN version=threaded dataset=small workers=8 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 1 ms CPU time for threaded with 8 threads. Accuracy was 85.00%
+RUN version=openmp dataset=small workers=8 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 12 ms CPU time for OpenMP. Accuracy was 85.00%
+RUN version=openmp dataset=small workers=8 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 6 ms CPU time for OpenMP. Accuracy was 85.00%
+RUN version=openmp dataset=small workers=8 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 17 ms CPU time for OpenMP. Accuracy was 85.00%
+RUN version=threaded dataset=small workers=16 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 4 ms CPU time for threaded with 16 threads. Accuracy was 85.00%
+RUN version=threaded dataset=small workers=16 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 4 ms CPU time for threaded with 16 threads. Accuracy was 85.00%
+RUN version=threaded dataset=small workers=16 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 5 ms CPU time for threaded with 16 threads. Accuracy was 85.00%
+RUN version=openmp dataset=small workers=16 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 38 ms CPU time for OpenMP. Accuracy was 85.00%
+RUN version=openmp dataset=small workers=16 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 33 ms CPU time for OpenMP. Accuracy was 85.00%
+RUN version=openmp dataset=small workers=16 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 19 ms CPU time for OpenMP. Accuracy was 85.00%
+RUN version=threaded dataset=small workers=32 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 6 ms CPU time for threaded with 32 threads. Accuracy was 85.00%
+RUN version=threaded dataset=small workers=32 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 6 ms CPU time for threaded with 32 threads. Accuracy was 85.00%
+RUN version=threaded dataset=small workers=32 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 6 ms CPU time for threaded with 32 threads. Accuracy was 85.00%
+RUN version=openmp dataset=small workers=32 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 4 ms CPU time for OpenMP. Accuracy was 85.00%
+RUN version=openmp dataset=small workers=32 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 3 ms CPU time for OpenMP. Accuracy was 85.00%
+RUN version=openmp dataset=small workers=32 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 3 ms CPU time for OpenMP. Accuracy was 85.00%
+RUN version=threaded dataset=small workers=64 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 13 ms CPU time for threaded with 64 threads. Accuracy was 85.00%
+RUN version=threaded dataset=small workers=64 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 12 ms CPU time for threaded with 64 threads. Accuracy was 85.00%
+RUN version=threaded dataset=small workers=64 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 12 ms CPU time for threaded with 64 threads. Accuracy was 85.00%
+RUN version=openmp dataset=small workers=64 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 3 ms CPU time for OpenMP. Accuracy was 85.00%
+RUN version=openmp dataset=small workers=64 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 2 ms CPU time for OpenMP. Accuracy was 85.00%
+RUN version=openmp dataset=small workers=64 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 2 ms CPU time for OpenMP. Accuracy was 85.00%
+RUN version=threaded dataset=small workers=128 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 17 ms CPU time for threaded with 128 threads. Accuracy was 85.00%
+RUN version=threaded dataset=small workers=128 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 18 ms CPU time for threaded with 128 threads. Accuracy was 85.00%
+RUN version=threaded dataset=small workers=128 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 18 ms CPU time for threaded with 128 threads. Accuracy was 85.00%
+RUN version=openmp dataset=small workers=128 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 6 ms CPU time for OpenMP. Accuracy was 85.00%
+RUN version=openmp dataset=small workers=128 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 6 ms CPU time for OpenMP. Accuracy was 85.00%
+RUN version=openmp dataset=small workers=128 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 5 ms CPU time for OpenMP. Accuracy was 85.00%
+RUN version=threaded dataset=medium workers=1 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 399 ms CPU time for threaded with 1 threads. Accuracy was 27.57%
+RUN version=threaded dataset=medium workers=1 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 398 ms CPU time for threaded with 1 threads. Accuracy was 27.57%
+RUN version=threaded dataset=medium workers=1 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 398 ms CPU time for threaded with 1 threads. Accuracy was 27.57%
+RUN version=openmp dataset=medium workers=1 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 390 ms CPU time for OpenMP. Accuracy was 27.57%
+RUN version=openmp dataset=medium workers=1 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 389 ms CPU time for OpenMP. Accuracy was 27.57%
+RUN version=openmp dataset=medium workers=1 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 391 ms CPU time for OpenMP. Accuracy was 27.57%
+RUN version=threaded dataset=medium workers=2 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 254 ms CPU time for threaded with 2 threads. Accuracy was 27.57%
+RUN version=threaded dataset=medium workers=2 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 216 ms CPU time for threaded with 2 threads. Accuracy was 27.57%
+RUN version=threaded dataset=medium workers=2 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 240 ms CPU time for threaded with 2 threads. Accuracy was 27.57%
+RUN version=openmp dataset=medium workers=2 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 196 ms CPU time for OpenMP. Accuracy was 27.57%
+RUN version=openmp dataset=medium workers=2 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 196 ms CPU time for OpenMP. Accuracy was 27.57%
+RUN version=openmp dataset=medium workers=2 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 196 ms CPU time for OpenMP. Accuracy was 27.57%
+RUN version=threaded dataset=medium workers=4 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 108 ms CPU time for threaded with 4 threads. Accuracy was 27.57%
+RUN version=threaded dataset=medium workers=4 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 133 ms CPU time for threaded with 4 threads. Accuracy was 27.57%
+RUN version=threaded dataset=medium workers=4 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 203 ms CPU time for threaded with 4 threads. Accuracy was 27.57%
+RUN version=openmp dataset=medium workers=4 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 99 ms CPU time for OpenMP. Accuracy was 27.57%
+RUN version=openmp dataset=medium workers=4 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 100 ms CPU time for OpenMP. Accuracy was 27.57%
+RUN version=openmp dataset=medium workers=4 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 100 ms CPU time for OpenMP. Accuracy was 27.57%
+RUN version=threaded dataset=medium workers=8 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 92 ms CPU time for threaded with 8 threads. Accuracy was 27.57%
+RUN version=threaded dataset=medium workers=8 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 88 ms CPU time for threaded with 8 threads. Accuracy was 27.57%
+RUN version=threaded dataset=medium workers=8 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 90 ms CPU time for threaded with 8 threads. Accuracy was 27.57%
+RUN version=openmp dataset=medium workers=8 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 90 ms CPU time for OpenMP. Accuracy was 27.57%
+RUN version=openmp dataset=medium workers=8 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 219 ms CPU time for OpenMP. Accuracy was 27.57%
+RUN version=openmp dataset=medium workers=8 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 83 ms CPU time for OpenMP. Accuracy was 27.57%
+RUN version=threaded dataset=medium workers=16 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 69 ms CPU time for threaded with 16 threads. Accuracy was 27.57%
+RUN version=threaded dataset=medium workers=16 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 61 ms CPU time for threaded with 16 threads. Accuracy was 27.57%
+RUN version=threaded dataset=medium workers=16 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 75 ms CPU time for threaded with 16 threads. Accuracy was 27.57%
+RUN version=openmp dataset=medium workers=16 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 63 ms CPU time for OpenMP. Accuracy was 27.57%
+RUN version=openmp dataset=medium workers=16 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 81 ms CPU time for OpenMP. Accuracy was 27.57%
+RUN version=openmp dataset=medium workers=16 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 116 ms CPU time for OpenMP. Accuracy was 27.57%
+RUN version=threaded dataset=medium workers=32 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 74 ms CPU time for threaded with 32 threads. Accuracy was 27.57%
+RUN version=threaded dataset=medium workers=32 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 73 ms CPU time for threaded with 32 threads. Accuracy was 27.57%
+RUN version=threaded dataset=medium workers=32 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 73 ms CPU time for threaded with 32 threads. Accuracy was 27.57%
+RUN version=openmp dataset=medium workers=32 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 39 ms CPU time for OpenMP. Accuracy was 27.57%
+RUN version=openmp dataset=medium workers=32 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 40 ms CPU time for OpenMP. Accuracy was 27.57%
+RUN version=openmp dataset=medium workers=32 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 41 ms CPU time for OpenMP. Accuracy was 27.57%
+RUN version=threaded dataset=medium workers=64 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 125 ms CPU time for threaded with 64 threads. Accuracy was 27.57%
+RUN version=threaded dataset=medium workers=64 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 125 ms CPU time for threaded with 64 threads. Accuracy was 27.57%
+RUN version=threaded dataset=medium workers=64 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 125 ms CPU time for threaded with 64 threads. Accuracy was 27.57%
+RUN version=openmp dataset=medium workers=64 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 23 ms CPU time for OpenMP. Accuracy was 27.57%
+RUN version=openmp dataset=medium workers=64 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 36 ms CPU time for OpenMP. Accuracy was 27.57%
+RUN version=openmp dataset=medium workers=64 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 27 ms CPU time for OpenMP. Accuracy was 27.57%
+RUN version=threaded dataset=medium workers=128 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 244 ms CPU time for threaded with 128 threads. Accuracy was 27.57%
+RUN version=threaded dataset=medium workers=128 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 240 ms CPU time for threaded with 128 threads. Accuracy was 27.57%
+RUN version=threaded dataset=medium workers=128 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 240 ms CPU time for threaded with 128 threads. Accuracy was 27.57%
+RUN version=openmp dataset=medium workers=128 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 27 ms CPU time for OpenMP. Accuracy was 27.57%
+RUN version=openmp dataset=medium workers=128 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 32 ms CPU time for OpenMP. Accuracy was 27.57%
+RUN version=openmp dataset=medium workers=128 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 31 ms CPU time for OpenMP. Accuracy was 27.57%
+RUN version=threaded dataset=large workers=1 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 7715 ms CPU time for threaded with 1 threads. Accuracy was 99.48%
+RUN version=threaded dataset=large workers=1 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 7703 ms CPU time for threaded with 1 threads. Accuracy was 99.48%
+RUN version=threaded dataset=large workers=1 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 7702 ms CPU time for threaded with 1 threads. Accuracy was 99.48%
+RUN version=openmp dataset=large workers=1 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 7557 ms CPU time for OpenMP. Accuracy was 99.48%
+RUN version=openmp dataset=large workers=1 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 7553 ms CPU time for OpenMP. Accuracy was 99.48%
+RUN version=openmp dataset=large workers=1 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 7547 ms CPU time for OpenMP. Accuracy was 99.48%
+RUN version=threaded dataset=large workers=2 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 3897 ms CPU time for threaded with 2 threads. Accuracy was 99.48%
+RUN version=threaded dataset=large workers=2 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 3906 ms CPU time for threaded with 2 threads. Accuracy was 99.48%
+RUN version=threaded dataset=large workers=2 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 4025 ms CPU time for threaded with 2 threads. Accuracy was 99.48%
+RUN version=openmp dataset=large workers=2 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 3787 ms CPU time for OpenMP. Accuracy was 99.48%
+RUN version=openmp dataset=large workers=2 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 3785 ms CPU time for OpenMP. Accuracy was 99.48%
+RUN version=openmp dataset=large workers=2 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 3804 ms CPU time for OpenMP. Accuracy was 99.48%
+RUN version=threaded dataset=large workers=4 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 1959 ms CPU time for threaded with 4 threads. Accuracy was 99.48%
+RUN version=threaded dataset=large workers=4 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 2039 ms CPU time for threaded with 4 threads. Accuracy was 99.48%
+RUN version=threaded dataset=large workers=4 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 1981 ms CPU time for threaded with 4 threads. Accuracy was 99.48%
+RUN version=openmp dataset=large workers=4 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 1895 ms CPU time for OpenMP. Accuracy was 99.48%
+RUN version=openmp dataset=large workers=4 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 2725 ms CPU time for OpenMP. Accuracy was 99.48%
+RUN version=openmp dataset=large workers=4 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 2519 ms CPU time for OpenMP. Accuracy was 99.48%
+RUN version=threaded dataset=large workers=8 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 1055 ms CPU time for threaded with 8 threads. Accuracy was 99.48%
+RUN version=threaded dataset=large workers=8 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 1045 ms CPU time for threaded with 8 threads. Accuracy was 99.48%
+RUN version=threaded dataset=large workers=8 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 1045 ms CPU time for threaded with 8 threads. Accuracy was 99.48%
+RUN version=openmp dataset=large workers=8 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 956 ms CPU time for OpenMP. Accuracy was 99.48%
+RUN version=openmp dataset=large workers=8 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 952 ms CPU time for OpenMP. Accuracy was 99.48%
+RUN version=openmp dataset=large workers=8 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 952 ms CPU time for OpenMP. Accuracy was 99.48%
+RUN version=threaded dataset=large workers=16 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 748 ms CPU time for threaded with 16 threads. Accuracy was 99.48%
+RUN version=threaded dataset=large workers=16 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 736 ms CPU time for threaded with 16 threads. Accuracy was 99.48%
+RUN version=threaded dataset=large workers=16 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 1069 ms CPU time for threaded with 16 threads. Accuracy was 99.48%
+RUN version=openmp dataset=large workers=16 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 722 ms CPU time for OpenMP. Accuracy was 99.48%
+RUN version=openmp dataset=large workers=16 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 748 ms CPU time for OpenMP. Accuracy was 99.48%
+RUN version=openmp dataset=large workers=16 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 758 ms CPU time for OpenMP. Accuracy was 99.48%
+RUN version=threaded dataset=large workers=32 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 590 ms CPU time for threaded with 32 threads. Accuracy was 99.48%
+RUN version=threaded dataset=large workers=32 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 570 ms CPU time for threaded with 32 threads. Accuracy was 99.48%
+RUN version=threaded dataset=large workers=32 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 522 ms CPU time for threaded with 32 threads. Accuracy was 99.48%
+RUN version=openmp dataset=large workers=32 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 445 ms CPU time for OpenMP. Accuracy was 99.48%
+RUN version=openmp dataset=large workers=32 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 542 ms CPU time for OpenMP. Accuracy was 99.48%
+RUN version=openmp dataset=large workers=32 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 408 ms CPU time for OpenMP. Accuracy was 99.48%
+RUN version=threaded dataset=large workers=64 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 669 ms CPU time for threaded with 64 threads. Accuracy was 99.48%
+RUN version=threaded dataset=large workers=64 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 661 ms CPU time for threaded with 64 threads. Accuracy was 99.48%
+RUN version=threaded dataset=large workers=64 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 688 ms CPU time for threaded with 64 threads. Accuracy was 99.48%
+RUN version=openmp dataset=large workers=64 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 366 ms CPU time for OpenMP. Accuracy was 99.48%
+RUN version=openmp dataset=large workers=64 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 502 ms CPU time for OpenMP. Accuracy was 99.48%
+RUN version=openmp dataset=large workers=64 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 530 ms CPU time for OpenMP. Accuracy was 99.48%
+RUN version=threaded dataset=large workers=128 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 1174 ms CPU time for threaded with 128 threads. Accuracy was 99.48%
+RUN version=threaded dataset=large workers=128 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 1178 ms CPU time for threaded with 128 threads. Accuracy was 99.48%
+RUN version=threaded dataset=large workers=128 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 1165 ms CPU time for threaded with 128 threads. Accuracy was 99.48%
+RUN version=openmp dataset=large workers=128 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 365 ms CPU time for OpenMP. Accuracy was 99.48%
+RUN version=openmp dataset=large workers=128 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 548 ms CPU time for OpenMP. Accuracy was 99.48%
+RUN version=openmp dataset=large workers=128 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 348 ms CPU time for OpenMP. Accuracy was 99.48%
+RUN version=serial dataset=large workers=1 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 12483 ms CPU time for single-thread. Accuracy was 99.48%
+RUN version=serial dataset=large workers=1 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 12468 ms CPU time for single-thread. Accuracy was 99.48%
+RUN version=serial dataset=large workers=1 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 12468 ms CPU time for single-thread. Accuracy was 99.48%
+RUN version=serial dataset=medium workers=1 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 645 ms CPU time for single-thread. Accuracy was 27.57%
+RUN version=serial dataset=medium workers=1 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 643 ms CPU time for single-thread. Accuracy was 27.57%
+RUN version=serial dataset=medium workers=1 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 645 ms CPU time for single-thread. Accuracy was 27.57%
+RUN version=serial dataset=small workers=1 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 8 ms CPU time for single-thread. Accuracy was 85.00%
+RUN version=serial dataset=small workers=1 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 8 ms CPU time for single-thread. Accuracy was 85.00%
+RUN version=serial dataset=small workers=1 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 8 ms CPU time for single-thread. Accuracy was 85.00%

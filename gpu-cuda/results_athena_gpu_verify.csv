@@ -1,0 +1,37 @@
+machine,node_gpu,dataset,version,mismatches,predictions,cpu_accuracy
+athena,NVIDIA A100-SXM4-80GB,small,cuda-global,0,160,85.0
+athena,NVIDIA A100-SXM4-80GB,small,cuda-shared,0,160,85.0
+athena,NVIDIA A100-SXM4-80GB,small,cuda-warp,0,160,85.0
+athena,NVIDIA A100-SXM4-80GB,small,cuda-warp_shared,0,160,85.0
+athena,NVIDIA A100-SXM4-80GB,medium,cuda-global,0,740,27.57
+athena,NVIDIA A100-SXM4-80GB,medium,cuda-shared,0,740,27.57
+athena,NVIDIA A100-SXM4-80GB,medium,cuda-warp,0,740,27.57
+athena,NVIDIA A100-SXM4-80GB,medium,cuda-warp_shared,0,740,27.57
+athena,NVIDIA A100-SXM4-80GB,large,cuda-global,0,3436,99.48
+athena,NVIDIA A100-SXM4-80GB,large,cuda-shared,0,3436,99.48
+athena,NVIDIA A100-SXM4-80GB,large,cuda-warp,0,3436,99.48
+athena,NVIDIA A100-SXM4-80GB,large,cuda-warp_shared,0,3436,99.48
+athena,Tesla V100S-PCIE-32GB,small,cuda-global,0,160,85.0
+athena,Tesla V100S-PCIE-32GB,small,cuda-shared,0,160,85.0
+athena,Tesla V100S-PCIE-32GB,small,cuda-warp,0,160,85.0
+athena,Tesla V100S-PCIE-32GB,small,cuda-warp_shared,0,160,85.0
+athena,Tesla V100S-PCIE-32GB,medium,cuda-global,0,740,27.57
+athena,Tesla V100S-PCIE-32GB,medium,cuda-shared,0,740,27.57
+athena,Tesla V100S-PCIE-32GB,medium,cuda-warp,0,740,27.57
+athena,Tesla V100S-PCIE-32GB,medium,cuda-warp_shared,0,740,27.57
+athena,Tesla V100S-PCIE-32GB,large,cuda-global,0,3436,99.48
+athena,Tesla V100S-PCIE-32GB,large,cuda-shared,0,3436,99.48
+athena,Tesla V100S-PCIE-32GB,large,cuda-warp,0,3436,99.48
+athena,Tesla V100S-PCIE-32GB,large,cuda-warp_shared,0,3436,99.48
+athena,NVIDIA H100 80GB HBM3,small,cuda-global,0,160,85.0
+athena,NVIDIA H100 80GB HBM3,small,cuda-shared,0,160,85.0
+athena,NVIDIA H100 80GB HBM3,small,cuda-warp,0,160,85.0
+athena,NVIDIA H100 80GB HBM3,small,cuda-warp_shared,0,160,85.0
+athena,NVIDIA H100 80GB HBM3,medium,cuda-global,0,740,27.57
+athena,NVIDIA H100 80GB HBM3,medium,cuda-shared,0,740,27.57
+athena,NVIDIA H100 80GB HBM3,medium,cuda-warp,0,740,27.57
+athena,NVIDIA H100 80GB HBM3,medium,cuda-warp_shared,0,740,27.57
+athena,NVIDIA H100 80GB HBM3,large,cuda-global,0,3436,99.48
+athena,NVIDIA H100 80GB HBM3,large,cuda-shared,0,3436,99.48
+athena,NVIDIA H100 80GB HBM3,large,cuda-warp,0,3436,99.48
+athena,NVIDIA H100 80GB HBM3,large,cuda-warp_shared,0,3436,99.48

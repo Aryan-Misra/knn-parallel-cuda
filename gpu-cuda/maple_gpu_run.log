@@ -1,0 +1,813 @@
+ENV host=maple.cs.vcu.edu nvcc=/usr/local/cuda-12.3/bin/nvcc mpicxx=/usr/local/lib/egr/modules/openmpi/bin/mpicxx arch=-arch=sm_61 gpu=NVIDIA GeForce GTX 1080 Ti
+COMPUTE MODE 0, Default 
+GPUS GPU 0: NVIDIA GeForce GTX 1080 Ti (UUID: GPU-3b6922dd-2271-78c8-31aa-329777c550e2);  CUDA_VISIBLE_DEVICES=0
+LIBS 	libmpi_cxx.so.40 => /usr/local/lib/egr/modules/openmpi/lib/x86_64-linux-gnu/libmpi_cxx.so.40 (0x00007f9595325000);	libmpi.so.40 => /usr/local/lib/egr/modules/openmpi/lib/x86_64-linux-gnu/libmpi.so.40 (0x00007f95951ee000);	libopen-pal.so.40 => /usr/local/lib/egr/modules/openmpi/lib/x86_64-linux-gnu/libopen-pal.so.40 (0x00007f9594cb0000);	libopen-rte.so.40 => /usr/local/lib/egr/modules/openmpi/lib/x86_64-linux-gnu/libopen-rte.so.40 (0x00007f9594bf3000);
+SMOKE TEST (direct, no launcher)
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.661 ms total time for MPI+CUDA-shared with 1 processes and 256 threads per block (1 GPU(s) visible per node) on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.047 ms, kernel 1.068 ms, d2h 0.010 ms
+TRY LAUNCHER: mpirun -np 1
+LAUNCHER OK: mpirun -np 1
+RUN machine=maple version=mpi-cuda-warp_shared dataset=small workers=1 rep=1 nodes=1 tpb=1024
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.674 ms total time for MPI+CUDA-warp_shared with 1 processes and 1024 threads per block (1 GPU(s) visible per node) on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.038 ms, kernel 0.335 ms, d2h 0.012 ms
+RUN machine=maple version=mpi-cuda-warp_shared dataset=small workers=1 rep=2 nodes=1 tpb=1024
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.669 ms total time for MPI+CUDA-warp_shared with 1 processes and 1024 threads per block (1 GPU(s) visible per node) on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.042 ms, kernel 0.336 ms, d2h 0.011 ms
+RUN machine=maple version=mpi-cuda-warp_shared dataset=small workers=1 rep=3 nodes=1 tpb=1024
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.654 ms total time for MPI+CUDA-warp_shared with 1 processes and 1024 threads per block (1 GPU(s) visible per node) on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.037 ms, kernel 0.341 ms, d2h 0.011 ms
+RUN machine=maple version=mpi-cuda-shared dataset=small workers=1 rep=1 nodes=1 tpb=256
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.336 ms total time for MPI+CUDA-shared with 1 processes and 256 threads per block (1 GPU(s) visible per node) on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.041 ms, kernel 0.996 ms, d2h 0.013 ms
+RUN machine=maple version=mpi-cuda-shared dataset=small workers=1 rep=2 nodes=1 tpb=256
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.334 ms total time for MPI+CUDA-shared with 1 processes and 256 threads per block (1 GPU(s) visible per node) on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.037 ms, kernel 0.993 ms, d2h 0.013 ms
+RUN machine=maple version=mpi-cuda-shared dataset=small workers=1 rep=3 nodes=1 tpb=256
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.335 ms total time for MPI+CUDA-shared with 1 processes and 256 threads per block (1 GPU(s) visible per node) on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.037 ms, kernel 0.995 ms, d2h 0.013 ms
+RUN machine=maple version=mpi-cuda-warp dataset=small workers=1 rep=1 nodes=1 tpb=256
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.627 ms total time for MPI+CUDA-warp with 1 processes and 256 threads per block (1 GPU(s) visible per node) on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.031 ms, kernel 0.322 ms, d2h 0.008 ms
+RUN machine=maple version=mpi-cuda-warp dataset=small workers=1 rep=2 nodes=1 tpb=256
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.669 ms total time for MPI+CUDA-warp with 1 processes and 256 threads per block (1 GPU(s) visible per node) on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.038 ms, kernel 0.330 ms, d2h 0.009 ms
+RUN machine=maple version=mpi-cuda-warp dataset=small workers=1 rep=3 nodes=1 tpb=256
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.684 ms total time for MPI+CUDA-warp with 1 processes and 256 threads per block (1 GPU(s) visible per node) on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.043 ms, kernel 0.334 ms, d2h 0.009 ms
+RUN machine=maple version=mpi-cuda-warp_shared dataset=medium workers=1 rep=1 nodes=1 tpb=1024
+The 3-NN classifier for 740 test instances and 14708 train instances required 1.620 ms total time for MPI+CUDA-warp_shared with 1 processes and 1024 threads per block (1 GPU(s) visible per node) on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.209 ms, kernel 1.038 ms, d2h 0.012 ms
+RUN machine=maple version=mpi-cuda-warp_shared dataset=medium workers=1 rep=2 nodes=1 tpb=1024
+The 3-NN classifier for 740 test instances and 14708 train instances required 1.619 ms total time for MPI+CUDA-warp_shared with 1 processes and 1024 threads per block (1 GPU(s) visible per node) on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.209 ms, kernel 1.020 ms, d2h 0.010 ms
+RUN machine=maple version=mpi-cuda-warp_shared dataset=medium workers=1 rep=3 nodes=1 tpb=1024
+The 3-NN classifier for 740 test instances and 14708 train instances required 1.542 ms total time for MPI+CUDA-warp_shared with 1 processes and 1024 threads per block (1 GPU(s) visible per node) on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.198 ms, kernel 1.006 ms, d2h 0.013 ms
+RUN machine=maple version=mpi-cuda-shared dataset=medium workers=1 rep=1 nodes=1 tpb=256
+The 3-NN classifier for 740 test instances and 14708 train instances required 9.931 ms total time for MPI+CUDA-shared with 1 processes and 256 threads per block (1 GPU(s) visible per node) on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.201 ms, kernel 9.333 ms, d2h 0.016 ms
+RUN machine=maple version=mpi-cuda-shared dataset=medium workers=1 rep=2 nodes=1 tpb=256
+The 3-NN classifier for 740 test instances and 14708 train instances required 9.922 ms total time for MPI+CUDA-shared with 1 processes and 256 threads per block (1 GPU(s) visible per node) on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.202 ms, kernel 9.321 ms, d2h 0.016 ms
+RUN machine=maple version=mpi-cuda-shared dataset=medium workers=1 rep=3 nodes=1 tpb=256
+The 3-NN classifier for 740 test instances and 14708 train instances required 9.912 ms total time for MPI+CUDA-shared with 1 processes and 256 threads per block (1 GPU(s) visible per node) on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.200 ms, kernel 9.315 ms, d2h 0.018 ms
+RUN machine=maple version=mpi-cuda-warp dataset=medium workers=1 rep=1 nodes=1 tpb=256
+The 3-NN classifier for 740 test instances and 14708 train instances required 2.373 ms total time for MPI+CUDA-warp with 1 processes and 256 threads per block (1 GPU(s) visible per node) on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.200 ms, kernel 1.785 ms, d2h 0.012 ms
+RUN machine=maple version=mpi-cuda-warp dataset=medium workers=1 rep=2 nodes=1 tpb=256
+The 3-NN classifier for 740 test instances and 14708 train instances required 2.359 ms total time for MPI+CUDA-warp with 1 processes and 256 threads per block (1 GPU(s) visible per node) on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.197 ms, kernel 1.780 ms, d2h 0.017 ms
+RUN machine=maple version=mpi-cuda-warp dataset=medium workers=1 rep=3 nodes=1 tpb=256
+The 3-NN classifier for 740 test instances and 14708 train instances required 2.359 ms total time for MPI+CUDA-warp with 1 processes and 256 threads per block (1 GPU(s) visible per node) on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.197 ms, kernel 1.779 ms, d2h 0.012 ms
+RUN machine=maple version=mpi-cuda-warp_shared dataset=large workers=1 rep=1 nodes=1 tpb=1024
+The 3-NN classifier for 3436 test instances and 61606 train instances required 11.409 ms total time for MPI+CUDA-warp_shared with 1 processes and 1024 threads per block (1 GPU(s) visible per node) on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.513 ms, kernel 10.154 ms, d2h 0.024 ms
+RUN machine=maple version=mpi-cuda-warp_shared dataset=large workers=1 rep=2 nodes=1 tpb=1024
+The 3-NN classifier for 3436 test instances and 61606 train instances required 11.404 ms total time for MPI+CUDA-warp_shared with 1 processes and 1024 threads per block (1 GPU(s) visible per node) on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.512 ms, kernel 10.146 ms, d2h 0.027 ms
+RUN machine=maple version=mpi-cuda-warp_shared dataset=large workers=1 rep=3 nodes=1 tpb=1024
+The 3-NN classifier for 3436 test instances and 61606 train instances required 11.426 ms total time for MPI+CUDA-warp_shared with 1 processes and 1024 threads per block (1 GPU(s) visible per node) on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.515 ms, kernel 10.176 ms, d2h 0.024 ms
+RUN machine=maple version=mpi-cuda-shared dataset=large workers=1 rep=1 nodes=1 tpb=256
+The 3-NN classifier for 3436 test instances and 61606 train instances required 37.745 ms total time for MPI+CUDA-shared with 1 processes and 256 threads per block (1 GPU(s) visible per node) on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.521 ms, kernel 36.478 ms, d2h 0.024 ms
+RUN machine=maple version=mpi-cuda-shared dataset=large workers=1 rep=2 nodes=1 tpb=256
+The 3-NN classifier for 3436 test instances and 61606 train instances required 37.684 ms total time for MPI+CUDA-shared with 1 processes and 256 threads per block (1 GPU(s) visible per node) on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.507 ms, kernel 36.460 ms, d2h 0.018 ms
+RUN machine=maple version=mpi-cuda-shared dataset=large workers=1 rep=3 nodes=1 tpb=256
+The 3-NN classifier for 3436 test instances and 61606 train instances required 37.718 ms total time for MPI+CUDA-shared with 1 processes and 256 threads per block (1 GPU(s) visible per node) on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.506 ms, kernel 36.465 ms, d2h 0.018 ms
+RUN machine=maple version=mpi-cuda-warp dataset=large workers=1 rep=1 nodes=1 tpb=256
+The 3-NN classifier for 3436 test instances and 61606 train instances required 56.960 ms total time for MPI+CUDA-warp with 1 processes and 256 threads per block (1 GPU(s) visible per node) on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.506 ms, kernel 55.707 ms, d2h 0.022 ms
+RUN machine=maple version=mpi-cuda-warp dataset=large workers=1 rep=2 nodes=1 tpb=256
+The 3-NN classifier for 3436 test instances and 61606 train instances required 57.047 ms total time for MPI+CUDA-warp with 1 processes and 256 threads per block (1 GPU(s) visible per node) on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.509 ms, kernel 55.783 ms, d2h 0.026 ms
+RUN machine=maple version=mpi-cuda-warp dataset=large workers=1 rep=3 nodes=1 tpb=256
+The 3-NN classifier for 3436 test instances and 61606 train instances required 57.217 ms total time for MPI+CUDA-warp with 1 processes and 256 threads per block (1 GPU(s) visible per node) on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.499 ms, kernel 55.981 ms, d2h 0.022 ms
+MPI DONE
+ENV host=maple.cs.vcu.edu nvcc=/usr/local/cuda-12.3/bin/nvcc mpicxx=/usr/local/lib/egr/modules/openmpi/bin/mpicxx arch=-arch=sm_61 gpu=NVIDIA GeForce GTX 1080 Ti
+VERIFYRUN machine=maple dataset=small version=cuda-global
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.522 ms total time for CUDA-global with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+VERIFY: 0 mismatches out of 160 predictions vs. serial CPU (CPU accuracy 85.00%)
+VERIFYRUN machine=maple dataset=small version=cuda-shared
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.264 ms total time for CUDA-shared with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+VERIFY: 0 mismatches out of 160 predictions vs. serial CPU (CPU accuracy 85.00%)
+VERIFYRUN machine=maple dataset=small version=cuda-warp
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.596 ms total time for CUDA-warp with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+VERIFY: 0 mismatches out of 160 predictions vs. serial CPU (CPU accuracy 85.00%)
+VERIFYRUN machine=maple dataset=small version=cuda-warp_shared
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.596 ms total time for CUDA-warp_shared with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+VERIFY: 0 mismatches out of 160 predictions vs. serial CPU (CPU accuracy 85.00%)
+RUN machine=maple version=serial dataset=small workers=1 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 6 ms CPU time for single-thread. Accuracy was 85.00%
+RUN machine=maple version=serial_O3 dataset=small workers=1 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 1 ms CPU time for single-thread. Accuracy was 85.00%
+RUN machine=maple version=serial dataset=small workers=1 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 6 ms CPU time for single-thread. Accuracy was 85.00%
+RUN machine=maple version=serial_O3 dataset=small workers=1 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 1 ms CPU time for single-thread. Accuracy was 85.00%
+RUN machine=maple version=serial dataset=small workers=1 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 6 ms CPU time for single-thread. Accuracy was 85.00%
+RUN machine=maple version=serial_O3 dataset=small workers=1 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 1 ms CPU time for single-thread. Accuracy was 85.00%
+RUN machine=maple version=cuda-global dataset=small workers=32 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.496 ms total time for CUDA-global with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.033 ms, kernel 1.219 ms, d2h 0.016 ms
+RUN machine=maple version=cuda-global dataset=small workers=32 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.494 ms total time for CUDA-global with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.038 ms, kernel 1.212 ms, d2h 0.015 ms
+RUN machine=maple version=cuda-global dataset=small workers=32 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.500 ms total time for CUDA-global with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.041 ms, kernel 1.214 ms, d2h 0.014 ms
+RUN machine=maple version=cuda-global dataset=small workers=64 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.523 ms total time for CUDA-global with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.043 ms, kernel 1.240 ms, d2h 0.011 ms
+RUN machine=maple version=cuda-global dataset=small workers=64 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.492 ms total time for CUDA-global with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.042 ms, kernel 1.219 ms, d2h 0.011 ms
+RUN machine=maple version=cuda-global dataset=small workers=64 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.488 ms total time for CUDA-global with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.033 ms, kernel 1.219 ms, d2h 0.011 ms
+RUN machine=maple version=cuda-global dataset=small workers=128 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.501 ms total time for CUDA-global with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.037 ms, kernel 1.224 ms, d2h 0.011 ms
+RUN machine=maple version=cuda-global dataset=small workers=128 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.504 ms total time for CUDA-global with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.037 ms, kernel 1.225 ms, d2h 0.010 ms
+RUN machine=maple version=cuda-global dataset=small workers=128 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.509 ms total time for CUDA-global with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.037 ms, kernel 1.222 ms, d2h 0.010 ms
+RUN machine=maple version=cuda-global dataset=small workers=256 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.515 ms total time for CUDA-global with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.037 ms, kernel 1.232 ms, d2h 0.015 ms
+RUN machine=maple version=cuda-global dataset=small workers=256 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.520 ms total time for CUDA-global with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.042 ms, kernel 1.236 ms, d2h 0.010 ms
+RUN machine=maple version=cuda-global dataset=small workers=256 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.516 ms total time for CUDA-global with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.038 ms, kernel 1.231 ms, d2h 0.013 ms
+RUN machine=maple version=cuda-global dataset=small workers=512 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.512 ms total time for CUDA-global with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.037 ms, kernel 1.232 ms, d2h 0.016 ms
+RUN machine=maple version=cuda-global dataset=small workers=512 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.516 ms total time for CUDA-global with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.037 ms, kernel 1.237 ms, d2h 0.014 ms
+RUN machine=maple version=cuda-global dataset=small workers=512 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.513 ms total time for CUDA-global with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.038 ms, kernel 1.234 ms, d2h 0.013 ms
+RUN machine=maple version=cuda-global dataset=small workers=1024 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.520 ms total time for CUDA-global with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.041 ms, kernel 1.233 ms, d2h 0.012 ms
+RUN machine=maple version=cuda-global dataset=small workers=1024 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.506 ms total time for CUDA-global with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.033 ms, kernel 1.231 ms, d2h 0.015 ms
+RUN machine=maple version=cuda-global dataset=small workers=1024 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.512 ms total time for CUDA-global with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.038 ms, kernel 1.228 ms, d2h 0.013 ms
+RUN machine=maple version=cuda-shared dataset=small workers=32 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.276 ms total time for CUDA-shared with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.039 ms, kernel 1.000 ms, d2h 0.014 ms
+RUN machine=maple version=cuda-shared dataset=small workers=32 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.278 ms total time for CUDA-shared with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.036 ms, kernel 1.000 ms, d2h 0.014 ms
+RUN machine=maple version=cuda-shared dataset=small workers=32 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.276 ms total time for CUDA-shared with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.032 ms, kernel 1.001 ms, d2h 0.013 ms
+RUN machine=maple version=cuda-shared dataset=small workers=64 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.247 ms total time for CUDA-shared with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.032 ms, kernel 0.981 ms, d2h 0.012 ms
+RUN machine=maple version=cuda-shared dataset=small workers=64 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.267 ms total time for CUDA-shared with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.042 ms, kernel 0.985 ms, d2h 0.012 ms
+RUN machine=maple version=cuda-shared dataset=small workers=64 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.260 ms total time for CUDA-shared with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.034 ms, kernel 0.984 ms, d2h 0.011 ms
+RUN machine=maple version=cuda-shared dataset=small workers=128 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.247 ms total time for CUDA-shared with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.037 ms, kernel 0.969 ms, d2h 0.014 ms
+RUN machine=maple version=cuda-shared dataset=small workers=128 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.249 ms total time for CUDA-shared with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.037 ms, kernel 0.972 ms, d2h 0.012 ms
+RUN machine=maple version=cuda-shared dataset=small workers=128 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.249 ms total time for CUDA-shared with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.037 ms, kernel 0.969 ms, d2h 0.011 ms
+RUN machine=maple version=cuda-shared dataset=small workers=256 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.263 ms total time for CUDA-shared with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.038 ms, kernel 0.977 ms, d2h 0.013 ms
+RUN machine=maple version=cuda-shared dataset=small workers=256 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.244 ms total time for CUDA-shared with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.037 ms, kernel 0.973 ms, d2h 0.013 ms
+RUN machine=maple version=cuda-shared dataset=small workers=256 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.253 ms total time for CUDA-shared with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.037 ms, kernel 0.977 ms, d2h 0.013 ms
+RUN machine=maple version=cuda-shared dataset=small workers=512 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.244 ms total time for CUDA-shared with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.038 ms, kernel 0.967 ms, d2h 0.014 ms
+RUN machine=maple version=cuda-shared dataset=small workers=512 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.264 ms total time for CUDA-shared with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.042 ms, kernel 0.975 ms, d2h 0.017 ms
+RUN machine=maple version=cuda-shared dataset=small workers=512 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.246 ms total time for CUDA-shared with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.042 ms, kernel 0.972 ms, d2h 0.009 ms
+RUN machine=maple version=cuda-shared dataset=small workers=1024 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.254 ms total time for CUDA-shared with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.038 ms, kernel 0.967 ms, d2h 0.012 ms
+RUN machine=maple version=cuda-shared dataset=small workers=1024 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.249 ms total time for CUDA-shared with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.038 ms, kernel 0.971 ms, d2h 0.010 ms
+RUN machine=maple version=cuda-shared dataset=small workers=1024 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 1.297 ms total time for CUDA-shared with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.041 ms, kernel 0.967 ms, d2h 0.011 ms
+RUN machine=maple version=cuda-warp dataset=small workers=32 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.593 ms total time for CUDA-warp with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.042 ms, kernel 0.319 ms, d2h 0.009 ms
+RUN machine=maple version=cuda-warp dataset=small workers=32 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.593 ms total time for CUDA-warp with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.042 ms, kernel 0.312 ms, d2h 0.009 ms
+RUN machine=maple version=cuda-warp dataset=small workers=32 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.580 ms total time for CUDA-warp with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.034 ms, kernel 0.310 ms, d2h 0.010 ms
+RUN machine=maple version=cuda-warp dataset=small workers=64 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.584 ms total time for CUDA-warp with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.036 ms, kernel 0.311 ms, d2h 0.009 ms
+RUN machine=maple version=cuda-warp dataset=small workers=64 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.593 ms total time for CUDA-warp with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.043 ms, kernel 0.318 ms, d2h 0.010 ms
+RUN machine=maple version=cuda-warp dataset=small workers=64 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.591 ms total time for CUDA-warp with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.039 ms, kernel 0.311 ms, d2h 0.008 ms
+RUN machine=maple version=cuda-warp dataset=small workers=128 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.594 ms total time for CUDA-warp with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.038 ms, kernel 0.314 ms, d2h 0.017 ms
+RUN machine=maple version=cuda-warp dataset=small workers=128 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.583 ms total time for CUDA-warp with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.038 ms, kernel 0.314 ms, d2h 0.008 ms
+RUN machine=maple version=cuda-warp dataset=small workers=128 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.601 ms total time for CUDA-warp with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.037 ms, kernel 0.311 ms, d2h 0.017 ms
+RUN machine=maple version=cuda-warp dataset=small workers=256 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.595 ms total time for CUDA-warp with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.039 ms, kernel 0.312 ms, d2h 0.015 ms
+RUN machine=maple version=cuda-warp dataset=small workers=256 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.587 ms total time for CUDA-warp with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.033 ms, kernel 0.309 ms, d2h 0.016 ms
+RUN machine=maple version=cuda-warp dataset=small workers=256 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.590 ms total time for CUDA-warp with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.037 ms, kernel 0.311 ms, d2h 0.009 ms
+RUN machine=maple version=cuda-warp dataset=small workers=512 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.600 ms total time for CUDA-warp with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.038 ms, kernel 0.324 ms, d2h 0.010 ms
+RUN machine=maple version=cuda-warp dataset=small workers=512 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.596 ms total time for CUDA-warp with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.038 ms, kernel 0.314 ms, d2h 0.010 ms
+RUN machine=maple version=cuda-warp dataset=small workers=512 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.595 ms total time for CUDA-warp with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.037 ms, kernel 0.318 ms, d2h 0.009 ms
+RUN machine=maple version=cuda-warp dataset=small workers=1024 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.601 ms total time for CUDA-warp with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.037 ms, kernel 0.324 ms, d2h 0.010 ms
+RUN machine=maple version=cuda-warp dataset=small workers=1024 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.613 ms total time for CUDA-warp with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.039 ms, kernel 0.327 ms, d2h 0.016 ms
+RUN machine=maple version=cuda-warp dataset=small workers=1024 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.602 ms total time for CUDA-warp with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.038 ms, kernel 0.330 ms, d2h 0.010 ms
+RUN machine=maple version=cuda-warp_shared dataset=small workers=32 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.739 ms total time for CUDA-warp_shared with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.037 ms, kernel 0.455 ms, d2h 0.012 ms
+RUN machine=maple version=cuda-warp_shared dataset=small workers=32 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.725 ms total time for CUDA-warp_shared with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.034 ms, kernel 0.453 ms, d2h 0.014 ms
+RUN machine=maple version=cuda-warp_shared dataset=small workers=32 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.730 ms total time for CUDA-warp_shared with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.037 ms, kernel 0.454 ms, d2h 0.014 ms
+RUN machine=maple version=cuda-warp_shared dataset=small workers=64 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.596 ms total time for CUDA-warp_shared with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.034 ms, kernel 0.326 ms, d2h 0.012 ms
+RUN machine=maple version=cuda-warp_shared dataset=small workers=64 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.604 ms total time for CUDA-warp_shared with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.038 ms, kernel 0.324 ms, d2h 0.013 ms
+RUN machine=maple version=cuda-warp_shared dataset=small workers=64 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.611 ms total time for CUDA-warp_shared with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.037 ms, kernel 0.327 ms, d2h 0.013 ms
+RUN machine=maple version=cuda-warp_shared dataset=small workers=128 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.595 ms total time for CUDA-warp_shared with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.042 ms, kernel 0.313 ms, d2h 0.015 ms
+RUN machine=maple version=cuda-warp_shared dataset=small workers=128 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.590 ms total time for CUDA-warp_shared with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.034 ms, kernel 0.313 ms, d2h 0.016 ms
+RUN machine=maple version=cuda-warp_shared dataset=small workers=128 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.593 ms total time for CUDA-warp_shared with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.042 ms, kernel 0.312 ms, d2h 0.015 ms
+RUN machine=maple version=cuda-warp_shared dataset=small workers=256 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.583 ms total time for CUDA-warp_shared with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.035 ms, kernel 0.308 ms, d2h 0.014 ms
+RUN machine=maple version=cuda-warp_shared dataset=small workers=256 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.597 ms total time for CUDA-warp_shared with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.039 ms, kernel 0.306 ms, d2h 0.016 ms
+RUN machine=maple version=cuda-warp_shared dataset=small workers=256 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.586 ms total time for CUDA-warp_shared with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.040 ms, kernel 0.308 ms, d2h 0.014 ms
+RUN machine=maple version=cuda-warp_shared dataset=small workers=512 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.594 ms total time for CUDA-warp_shared with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.041 ms, kernel 0.315 ms, d2h 0.011 ms
+RUN machine=maple version=cuda-warp_shared dataset=small workers=512 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.591 ms total time for CUDA-warp_shared with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.042 ms, kernel 0.308 ms, d2h 0.011 ms
+RUN machine=maple version=cuda-warp_shared dataset=small workers=512 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.596 ms total time for CUDA-warp_shared with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.042 ms, kernel 0.308 ms, d2h 0.012 ms
+RUN machine=maple version=cuda-warp_shared dataset=small workers=1024 rep=1
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.609 ms total time for CUDA-warp_shared with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.038 ms, kernel 0.327 ms, d2h 0.011 ms
+RUN machine=maple version=cuda-warp_shared dataset=small workers=1024 rep=2
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.592 ms total time for CUDA-warp_shared with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.038 ms, kernel 0.316 ms, d2h 0.012 ms
+RUN machine=maple version=cuda-warp_shared dataset=small workers=1024 rep=3
+The 3-NN classifier for 160 test instances and 1184 train instances required 0.601 ms total time for CUDA-warp_shared with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 85.00%
+GPU breakdown: h2d 0.038 ms, kernel 0.320 ms, d2h 0.010 ms
+VERIFYRUN machine=maple dataset=medium version=cuda-global
+The 3-NN classifier for 740 test instances and 14708 train instances required 15.815 ms total time for CUDA-global with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+VERIFY: 0 mismatches out of 740 predictions vs. serial CPU (CPU accuracy 27.57%)
+VERIFYRUN machine=maple dataset=medium version=cuda-shared
+The 3-NN classifier for 740 test instances and 14708 train instances required 9.765 ms total time for CUDA-shared with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+VERIFY: 0 mismatches out of 740 predictions vs. serial CPU (CPU accuracy 27.57%)
+VERIFYRUN machine=maple dataset=medium version=cuda-warp
+The 3-NN classifier for 740 test instances and 14708 train instances required 2.240 ms total time for CUDA-warp with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+VERIFY: 0 mismatches out of 740 predictions vs. serial CPU (CPU accuracy 27.57%)
+VERIFYRUN machine=maple dataset=medium version=cuda-warp_shared
+The 3-NN classifier for 740 test instances and 14708 train instances required 2.105 ms total time for CUDA-warp_shared with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+VERIFY: 0 mismatches out of 740 predictions vs. serial CPU (CPU accuracy 27.57%)
+RUN machine=maple version=serial dataset=medium workers=1 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 511 ms CPU time for single-thread. Accuracy was 27.57%
+RUN machine=maple version=serial_O3 dataset=medium workers=1 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 111 ms CPU time for single-thread. Accuracy was 27.57%
+RUN machine=maple version=serial dataset=medium workers=1 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 510 ms CPU time for single-thread. Accuracy was 27.57%
+RUN machine=maple version=serial_O3 dataset=medium workers=1 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 111 ms CPU time for single-thread. Accuracy was 27.57%
+RUN machine=maple version=serial dataset=medium workers=1 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 511 ms CPU time for single-thread. Accuracy was 27.57%
+RUN machine=maple version=serial_O3 dataset=medium workers=1 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 111 ms CPU time for single-thread. Accuracy was 27.57%
+RUN machine=maple version=cuda-global dataset=medium workers=32 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 15.570 ms total time for CUDA-global with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.230 ms, kernel 15.091 ms, d2h 0.012 ms
+RUN machine=maple version=cuda-global dataset=medium workers=32 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 15.558 ms total time for CUDA-global with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.225 ms, kernel 15.085 ms, d2h 0.011 ms
+RUN machine=maple version=cuda-global dataset=medium workers=32 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 15.563 ms total time for CUDA-global with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.226 ms, kernel 15.087 ms, d2h 0.012 ms
+RUN machine=maple version=cuda-global dataset=medium workers=64 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 15.630 ms total time for CUDA-global with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.227 ms, kernel 15.161 ms, d2h 0.011 ms
+RUN machine=maple version=cuda-global dataset=medium workers=64 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 15.647 ms total time for CUDA-global with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.227 ms, kernel 15.154 ms, d2h 0.012 ms
+RUN machine=maple version=cuda-global dataset=medium workers=64 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 15.639 ms total time for CUDA-global with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.225 ms, kernel 15.161 ms, d2h 0.013 ms
+RUN machine=maple version=cuda-global dataset=medium workers=128 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 15.563 ms total time for CUDA-global with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.226 ms, kernel 15.088 ms, d2h 0.010 ms
+RUN machine=maple version=cuda-global dataset=medium workers=128 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 15.568 ms total time for CUDA-global with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.227 ms, kernel 15.093 ms, d2h 0.011 ms
+RUN machine=maple version=cuda-global dataset=medium workers=128 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 15.578 ms total time for CUDA-global with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.225 ms, kernel 15.095 ms, d2h 0.011 ms
+RUN machine=maple version=cuda-global dataset=medium workers=256 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 15.771 ms total time for CUDA-global with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.223 ms, kernel 15.304 ms, d2h 0.013 ms
+RUN machine=maple version=cuda-global dataset=medium workers=256 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 15.790 ms total time for CUDA-global with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.226 ms, kernel 15.316 ms, d2h 0.014 ms
+RUN machine=maple version=cuda-global dataset=medium workers=256 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 15.800 ms total time for CUDA-global with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.227 ms, kernel 15.318 ms, d2h 0.017 ms
+RUN machine=maple version=cuda-global dataset=medium workers=512 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 17.123 ms total time for CUDA-global with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.232 ms, kernel 16.638 ms, d2h 0.015 ms
+RUN machine=maple version=cuda-global dataset=medium workers=512 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 17.117 ms total time for CUDA-global with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.227 ms, kernel 16.629 ms, d2h 0.018 ms
+RUN machine=maple version=cuda-global dataset=medium workers=512 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 17.098 ms total time for CUDA-global with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.226 ms, kernel 16.625 ms, d2h 0.011 ms
+RUN machine=maple version=cuda-global dataset=medium workers=1024 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 20.272 ms total time for CUDA-global with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.219 ms, kernel 19.802 ms, d2h 0.014 ms
+RUN machine=maple version=cuda-global dataset=medium workers=1024 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 20.179 ms total time for CUDA-global with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.219 ms, kernel 19.711 ms, d2h 0.016 ms
+RUN machine=maple version=cuda-global dataset=medium workers=1024 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 20.288 ms total time for CUDA-global with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.224 ms, kernel 19.814 ms, d2h 0.014 ms
+RUN machine=maple version=cuda-shared dataset=medium workers=32 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 10.342 ms total time for CUDA-shared with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.227 ms, kernel 9.861 ms, d2h 0.014 ms
+RUN machine=maple version=cuda-shared dataset=medium workers=32 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 10.329 ms total time for CUDA-shared with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.225 ms, kernel 9.858 ms, d2h 0.010 ms
+RUN machine=maple version=cuda-shared dataset=medium workers=32 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 10.361 ms total time for CUDA-shared with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.242 ms, kernel 9.866 ms, d2h 0.014 ms
+RUN machine=maple version=cuda-shared dataset=medium workers=64 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 9.923 ms total time for CUDA-shared with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.229 ms, kernel 9.438 ms, d2h 0.015 ms
+RUN machine=maple version=cuda-shared dataset=medium workers=64 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 9.904 ms total time for CUDA-shared with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.224 ms, kernel 9.441 ms, d2h 0.013 ms
+RUN machine=maple version=cuda-shared dataset=medium workers=64 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 9.919 ms total time for CUDA-shared with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.222 ms, kernel 9.441 ms, d2h 0.013 ms
+RUN machine=maple version=cuda-shared dataset=medium workers=128 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 9.647 ms total time for CUDA-shared with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.221 ms, kernel 9.178 ms, d2h 0.017 ms
+RUN machine=maple version=cuda-shared dataset=medium workers=128 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 9.663 ms total time for CUDA-shared with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.230 ms, kernel 9.187 ms, d2h 0.014 ms
+RUN machine=maple version=cuda-shared dataset=medium workers=128 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 9.678 ms total time for CUDA-shared with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.237 ms, kernel 9.188 ms, d2h 0.018 ms
+RUN machine=maple version=cuda-shared dataset=medium workers=256 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 9.769 ms total time for CUDA-shared with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.220 ms, kernel 9.296 ms, d2h 0.015 ms
+RUN machine=maple version=cuda-shared dataset=medium workers=256 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 9.757 ms total time for CUDA-shared with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.230 ms, kernel 9.279 ms, d2h 0.016 ms
+RUN machine=maple version=cuda-shared dataset=medium workers=256 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 9.778 ms total time for CUDA-shared with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.232 ms, kernel 9.290 ms, d2h 0.016 ms
+RUN machine=maple version=cuda-shared dataset=medium workers=512 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 10.275 ms total time for CUDA-shared with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.227 ms, kernel 9.806 ms, d2h 0.016 ms
+RUN machine=maple version=cuda-shared dataset=medium workers=512 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 10.283 ms total time for CUDA-shared with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.230 ms, kernel 9.801 ms, d2h 0.014 ms
+RUN machine=maple version=cuda-shared dataset=medium workers=512 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 10.283 ms total time for CUDA-shared with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.229 ms, kernel 9.805 ms, d2h 0.015 ms
+RUN machine=maple version=cuda-shared dataset=medium workers=1024 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 10.996 ms total time for CUDA-shared with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.222 ms, kernel 10.526 ms, d2h 0.010 ms
+RUN machine=maple version=cuda-shared dataset=medium workers=1024 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 10.999 ms total time for CUDA-shared with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.226 ms, kernel 10.529 ms, d2h 0.013 ms
+RUN machine=maple version=cuda-shared dataset=medium workers=1024 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 11.003 ms total time for CUDA-shared with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.229 ms, kernel 10.523 ms, d2h 0.015 ms
+RUN machine=maple version=cuda-warp dataset=medium workers=32 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 2.226 ms total time for CUDA-warp with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.229 ms, kernel 1.755 ms, d2h 0.010 ms
+RUN machine=maple version=cuda-warp dataset=medium workers=32 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 2.232 ms total time for CUDA-warp with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.228 ms, kernel 1.756 ms, d2h 0.014 ms
+RUN machine=maple version=cuda-warp dataset=medium workers=32 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 2.220 ms total time for CUDA-warp with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.225 ms, kernel 1.744 ms, d2h 0.010 ms
+RUN machine=maple version=cuda-warp dataset=medium workers=64 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 2.225 ms total time for CUDA-warp with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.232 ms, kernel 1.743 ms, d2h 0.014 ms
+RUN machine=maple version=cuda-warp dataset=medium workers=64 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 2.227 ms total time for CUDA-warp with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.229 ms, kernel 1.754 ms, d2h 0.016 ms
+RUN machine=maple version=cuda-warp dataset=medium workers=64 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 2.210 ms total time for CUDA-warp with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.226 ms, kernel 1.741 ms, d2h 0.011 ms
+RUN machine=maple version=cuda-warp dataset=medium workers=128 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 2.242 ms total time for CUDA-warp with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.256 ms, kernel 1.742 ms, d2h 0.012 ms
+RUN machine=maple version=cuda-warp dataset=medium workers=128 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 2.218 ms total time for CUDA-warp with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.230 ms, kernel 1.734 ms, d2h 0.016 ms
+RUN machine=maple version=cuda-warp dataset=medium workers=128 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 2.203 ms total time for CUDA-warp with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.222 ms, kernel 1.737 ms, d2h 0.010 ms
+RUN machine=maple version=cuda-warp dataset=medium workers=256 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 2.233 ms total time for CUDA-warp with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.222 ms, kernel 1.759 ms, d2h 0.016 ms
+RUN machine=maple version=cuda-warp dataset=medium workers=256 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 2.235 ms total time for CUDA-warp with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.227 ms, kernel 1.759 ms, d2h 0.015 ms
+RUN machine=maple version=cuda-warp dataset=medium workers=256 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 2.234 ms total time for CUDA-warp with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.229 ms, kernel 1.744 ms, d2h 0.012 ms
+RUN machine=maple version=cuda-warp dataset=medium workers=512 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 2.169 ms total time for CUDA-warp with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.225 ms, kernel 1.698 ms, d2h 0.011 ms
+RUN machine=maple version=cuda-warp dataset=medium workers=512 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 2.164 ms total time for CUDA-warp with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.220 ms, kernel 1.700 ms, d2h 0.013 ms
+RUN machine=maple version=cuda-warp dataset=medium workers=512 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 2.174 ms total time for CUDA-warp with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.227 ms, kernel 1.703 ms, d2h 0.014 ms
+RUN machine=maple version=cuda-warp dataset=medium workers=1024 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 2.331 ms total time for CUDA-warp with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.228 ms, kernel 1.854 ms, d2h 0.012 ms
+RUN machine=maple version=cuda-warp dataset=medium workers=1024 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 2.326 ms total time for CUDA-warp with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.226 ms, kernel 1.849 ms, d2h 0.015 ms
+RUN machine=maple version=cuda-warp dataset=medium workers=1024 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 2.339 ms total time for CUDA-warp with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.229 ms, kernel 1.846 ms, d2h 0.016 ms
+RUN machine=maple version=cuda-warp_shared dataset=medium workers=32 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 19.832 ms total time for CUDA-warp_shared with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.229 ms, kernel 19.358 ms, d2h 0.009 ms
+RUN machine=maple version=cuda-warp_shared dataset=medium workers=32 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 19.824 ms total time for CUDA-warp_shared with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.230 ms, kernel 19.350 ms, d2h 0.012 ms
+RUN machine=maple version=cuda-warp_shared dataset=medium workers=32 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 19.850 ms total time for CUDA-warp_shared with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.225 ms, kernel 19.371 ms, d2h 0.018 ms
+RUN machine=maple version=cuda-warp_shared dataset=medium workers=64 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 7.226 ms total time for CUDA-warp_shared with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.223 ms, kernel 6.753 ms, d2h 0.013 ms
+RUN machine=maple version=cuda-warp_shared dataset=medium workers=64 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 7.241 ms total time for CUDA-warp_shared with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.226 ms, kernel 6.769 ms, d2h 0.010 ms
+RUN machine=maple version=cuda-warp_shared dataset=medium workers=64 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 7.228 ms total time for CUDA-warp_shared with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.222 ms, kernel 6.748 ms, d2h 0.014 ms
+RUN machine=maple version=cuda-warp_shared dataset=medium workers=128 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 3.668 ms total time for CUDA-warp_shared with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.228 ms, kernel 3.196 ms, d2h 0.015 ms
+RUN machine=maple version=cuda-warp_shared dataset=medium workers=128 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 3.690 ms total time for CUDA-warp_shared with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.224 ms, kernel 3.223 ms, d2h 0.015 ms
+RUN machine=maple version=cuda-warp_shared dataset=medium workers=128 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 3.667 ms total time for CUDA-warp_shared with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.227 ms, kernel 3.189 ms, d2h 0.016 ms
+RUN machine=maple version=cuda-warp_shared dataset=medium workers=256 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 2.115 ms total time for CUDA-warp_shared with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.228 ms, kernel 1.635 ms, d2h 0.014 ms
+RUN machine=maple version=cuda-warp_shared dataset=medium workers=256 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 2.103 ms total time for CUDA-warp_shared with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.230 ms, kernel 1.626 ms, d2h 0.013 ms
+RUN machine=maple version=cuda-warp_shared dataset=medium workers=256 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 2.114 ms total time for CUDA-warp_shared with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.225 ms, kernel 1.624 ms, d2h 0.014 ms
+RUN machine=maple version=cuda-warp_shared dataset=medium workers=512 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 1.462 ms total time for CUDA-warp_shared with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.223 ms, kernel 0.989 ms, d2h 0.012 ms
+RUN machine=maple version=cuda-warp_shared dataset=medium workers=512 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 1.467 ms total time for CUDA-warp_shared with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.226 ms, kernel 0.986 ms, d2h 0.015 ms
+RUN machine=maple version=cuda-warp_shared dataset=medium workers=512 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 1.452 ms total time for CUDA-warp_shared with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.223 ms, kernel 0.987 ms, d2h 0.013 ms
+RUN machine=maple version=cuda-warp_shared dataset=medium workers=1024 rep=1
+The 3-NN classifier for 740 test instances and 14708 train instances required 1.455 ms total time for CUDA-warp_shared with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.229 ms, kernel 0.982 ms, d2h 0.013 ms
+RUN machine=maple version=cuda-warp_shared dataset=medium workers=1024 rep=2
+The 3-NN classifier for 740 test instances and 14708 train instances required 1.459 ms total time for CUDA-warp_shared with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.231 ms, kernel 0.979 ms, d2h 0.013 ms
+RUN machine=maple version=cuda-warp_shared dataset=medium workers=1024 rep=3
+The 3-NN classifier for 740 test instances and 14708 train instances required 1.467 ms total time for CUDA-warp_shared with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 27.57%
+GPU breakdown: h2d 0.232 ms, kernel 0.984 ms, d2h 0.013 ms
+VERIFYRUN machine=maple dataset=large version=cuda-global
+The 3-NN classifier for 3436 test instances and 61606 train instances required 70.251 ms total time for CUDA-global with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+VERIFY: 0 mismatches out of 3436 predictions vs. serial CPU (CPU accuracy 99.48%)
+VERIFYRUN machine=maple dataset=large version=cuda-shared
+The 3-NN classifier for 3436 test instances and 61606 train instances required 34.979 ms total time for CUDA-shared with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+VERIFY: 0 mismatches out of 3436 predictions vs. serial CPU (CPU accuracy 99.48%)
+VERIFYRUN machine=maple dataset=large version=cuda-warp
+The 3-NN classifier for 3436 test instances and 61606 train instances required 52.881 ms total time for CUDA-warp with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+VERIFY: 0 mismatches out of 3436 predictions vs. serial CPU (CPU accuracy 99.48%)
+VERIFYRUN machine=maple dataset=large version=cuda-warp_shared
+The 3-NN classifier for 3436 test instances and 61606 train instances required 19.105 ms total time for CUDA-warp_shared with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+VERIFY: 0 mismatches out of 3436 predictions vs. serial CPU (CPU accuracy 99.48%)
+RUN machine=maple version=serial dataset=large workers=1 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 9885 ms CPU time for single-thread. Accuracy was 99.48%
+RUN machine=maple version=serial_O3 dataset=large workers=1 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 2153 ms CPU time for single-thread. Accuracy was 99.48%
+RUN machine=maple version=serial dataset=large workers=1 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 9883 ms CPU time for single-thread. Accuracy was 99.48%
+RUN machine=maple version=serial_O3 dataset=large workers=1 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 2153 ms CPU time for single-thread. Accuracy was 99.48%
+RUN machine=maple version=serial dataset=large workers=1 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 9882 ms CPU time for single-thread. Accuracy was 99.48%
+RUN machine=maple version=serial_O3 dataset=large workers=1 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 2153 ms CPU time for single-thread. Accuracy was 99.48%
+RUN machine=maple version=cuda-global dataset=large workers=32 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 70.276 ms total time for CUDA-global with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.596 ms, kernel 69.169 ms, d2h 0.027 ms
+RUN machine=maple version=cuda-global dataset=large workers=32 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 63.178 ms total time for CUDA-global with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.591 ms, kernel 62.102 ms, d2h 0.024 ms
+RUN machine=maple version=cuda-global dataset=large workers=32 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 63.186 ms total time for CUDA-global with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.593 ms, kernel 62.095 ms, d2h 0.028 ms
+RUN machine=maple version=cuda-global dataset=large workers=64 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 63.316 ms total time for CUDA-global with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.602 ms, kernel 62.225 ms, d2h 0.025 ms
+RUN machine=maple version=cuda-global dataset=large workers=64 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 63.334 ms total time for CUDA-global with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.606 ms, kernel 62.224 ms, d2h 0.029 ms
+RUN machine=maple version=cuda-global dataset=large workers=64 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 63.305 ms total time for CUDA-global with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.590 ms, kernel 62.217 ms, d2h 0.024 ms
+RUN machine=maple version=cuda-global dataset=large workers=128 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 63.081 ms total time for CUDA-global with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.574 ms, kernel 62.018 ms, d2h 0.026 ms
+RUN machine=maple version=cuda-global dataset=large workers=128 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 61.457 ms total time for CUDA-global with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.595 ms, kernel 60.366 ms, d2h 0.021 ms
+RUN machine=maple version=cuda-global dataset=large workers=128 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 61.466 ms total time for CUDA-global with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.603 ms, kernel 60.366 ms, d2h 0.023 ms
+RUN machine=maple version=cuda-global dataset=large workers=256 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 61.479 ms total time for CUDA-global with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.594 ms, kernel 60.396 ms, d2h 0.027 ms
+RUN machine=maple version=cuda-global dataset=large workers=256 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 61.464 ms total time for CUDA-global with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.593 ms, kernel 60.384 ms, d2h 0.028 ms
+RUN machine=maple version=cuda-global dataset=large workers=256 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 61.499 ms total time for CUDA-global with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.602 ms, kernel 60.406 ms, d2h 0.028 ms
+RUN machine=maple version=cuda-global dataset=large workers=512 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 64.266 ms total time for CUDA-global with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.599 ms, kernel 63.183 ms, d2h 0.028 ms
+RUN machine=maple version=cuda-global dataset=large workers=512 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 64.308 ms total time for CUDA-global with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.603 ms, kernel 63.203 ms, d2h 0.024 ms
+RUN machine=maple version=cuda-global dataset=large workers=512 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 64.306 ms total time for CUDA-global with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.601 ms, kernel 63.213 ms, d2h 0.024 ms
+RUN machine=maple version=cuda-global dataset=large workers=1024 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 93.325 ms total time for CUDA-global with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.584 ms, kernel 92.253 ms, d2h 0.027 ms
+RUN machine=maple version=cuda-global dataset=large workers=1024 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 84.621 ms total time for CUDA-global with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.598 ms, kernel 83.531 ms, d2h 0.028 ms
+RUN machine=maple version=cuda-global dataset=large workers=1024 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 84.710 ms total time for CUDA-global with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.607 ms, kernel 83.626 ms, d2h 0.023 ms
+RUN machine=maple version=cuda-shared dataset=large workers=32 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 33.819 ms total time for CUDA-shared with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.582 ms, kernel 32.768 ms, d2h 0.025 ms
+RUN machine=maple version=cuda-shared dataset=large workers=32 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 33.815 ms total time for CUDA-shared with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.587 ms, kernel 32.755 ms, d2h 0.027 ms
+RUN machine=maple version=cuda-shared dataset=large workers=32 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 33.817 ms total time for CUDA-shared with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.587 ms, kernel 32.757 ms, d2h 0.023 ms
+RUN machine=maple version=cuda-shared dataset=large workers=64 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 31.099 ms total time for CUDA-shared with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.603 ms, kernel 30.012 ms, d2h 0.029 ms
+RUN machine=maple version=cuda-shared dataset=large workers=64 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 31.085 ms total time for CUDA-shared with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.590 ms, kernel 30.009 ms, d2h 0.027 ms
+RUN machine=maple version=cuda-shared dataset=large workers=64 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 31.109 ms total time for CUDA-shared with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.613 ms, kernel 30.008 ms, d2h 0.029 ms
+RUN machine=maple version=cuda-shared dataset=large workers=128 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 37.630 ms total time for CUDA-shared with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.588 ms, kernel 36.528 ms, d2h 0.022 ms
+RUN machine=maple version=cuda-shared dataset=large workers=128 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 37.630 ms total time for CUDA-shared with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.595 ms, kernel 36.533 ms, d2h 0.025 ms
+RUN machine=maple version=cuda-shared dataset=large workers=128 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 37.639 ms total time for CUDA-shared with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.578 ms, kernel 36.541 ms, d2h 0.021 ms
+RUN machine=maple version=cuda-shared dataset=large workers=256 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 37.515 ms total time for CUDA-shared with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.579 ms, kernel 36.435 ms, d2h 0.024 ms
+RUN machine=maple version=cuda-shared dataset=large workers=256 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 37.568 ms total time for CUDA-shared with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.591 ms, kernel 36.472 ms, d2h 0.028 ms
+RUN machine=maple version=cuda-shared dataset=large workers=256 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 37.581 ms total time for CUDA-shared with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.590 ms, kernel 36.463 ms, d2h 0.027 ms
+RUN machine=maple version=cuda-shared dataset=large workers=512 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 39.069 ms total time for CUDA-shared with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.587 ms, kernel 37.977 ms, d2h 0.023 ms
+RUN machine=maple version=cuda-shared dataset=large workers=512 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 39.101 ms total time for CUDA-shared with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.590 ms, kernel 38.008 ms, d2h 0.021 ms
+RUN machine=maple version=cuda-shared dataset=large workers=512 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 39.072 ms total time for CUDA-shared with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.589 ms, kernel 37.983 ms, d2h 0.029 ms
+RUN machine=maple version=cuda-shared dataset=large workers=1024 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 63.495 ms total time for CUDA-shared with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.594 ms, kernel 62.401 ms, d2h 0.023 ms
+RUN machine=maple version=cuda-shared dataset=large workers=1024 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 61.860 ms total time for CUDA-shared with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.611 ms, kernel 60.739 ms, d2h 0.026 ms
+RUN machine=maple version=cuda-shared dataset=large workers=1024 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 62.136 ms total time for CUDA-shared with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.584 ms, kernel 61.044 ms, d2h 0.026 ms
+RUN machine=maple version=cuda-warp dataset=large workers=32 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 34.798 ms total time for CUDA-warp with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.586 ms, kernel 33.706 ms, d2h 0.028 ms
+RUN machine=maple version=cuda-warp dataset=large workers=32 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 34.960 ms total time for CUDA-warp with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.590 ms, kernel 33.866 ms, d2h 0.027 ms
+RUN machine=maple version=cuda-warp dataset=large workers=32 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 34.735 ms total time for CUDA-warp with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.595 ms, kernel 33.615 ms, d2h 0.028 ms
+RUN machine=maple version=cuda-warp dataset=large workers=64 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 55.986 ms total time for CUDA-warp with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.595 ms, kernel 54.889 ms, d2h 0.028 ms
+RUN machine=maple version=cuda-warp dataset=large workers=64 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 55.735 ms total time for CUDA-warp with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.599 ms, kernel 54.636 ms, d2h 0.028 ms
+RUN machine=maple version=cuda-warp dataset=large workers=64 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 56.211 ms total time for CUDA-warp with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.618 ms, kernel 55.095 ms, d2h 0.024 ms
+RUN machine=maple version=cuda-warp dataset=large workers=128 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 55.774 ms total time for CUDA-warp with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.613 ms, kernel 54.653 ms, d2h 0.025 ms
+RUN machine=maple version=cuda-warp dataset=large workers=128 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 55.186 ms total time for CUDA-warp with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.593 ms, kernel 54.089 ms, d2h 0.029 ms
+RUN machine=maple version=cuda-warp dataset=large workers=128 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 55.457 ms total time for CUDA-warp with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.600 ms, kernel 54.341 ms, d2h 0.023 ms
+RUN machine=maple version=cuda-warp dataset=large workers=256 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 54.960 ms total time for CUDA-warp with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.587 ms, kernel 53.869 ms, d2h 0.028 ms
+RUN machine=maple version=cuda-warp dataset=large workers=256 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 53.802 ms total time for CUDA-warp with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.607 ms, kernel 52.703 ms, d2h 0.028 ms
+RUN machine=maple version=cuda-warp dataset=large workers=256 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 55.170 ms total time for CUDA-warp with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.585 ms, kernel 54.089 ms, d2h 0.025 ms
+RUN machine=maple version=cuda-warp dataset=large workers=512 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 53.364 ms total time for CUDA-warp with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.591 ms, kernel 52.263 ms, d2h 0.028 ms
+RUN machine=maple version=cuda-warp dataset=large workers=512 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 52.715 ms total time for CUDA-warp with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.592 ms, kernel 51.625 ms, d2h 0.023 ms
+RUN machine=maple version=cuda-warp dataset=large workers=512 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 53.469 ms total time for CUDA-warp with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.589 ms, kernel 52.373 ms, d2h 0.028 ms
+RUN machine=maple version=cuda-warp dataset=large workers=1024 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 52.881 ms total time for CUDA-warp with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.590 ms, kernel 51.788 ms, d2h 0.029 ms
+RUN machine=maple version=cuda-warp dataset=large workers=1024 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 52.292 ms total time for CUDA-warp with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.590 ms, kernel 51.199 ms, d2h 0.029 ms
+RUN machine=maple version=cuda-warp dataset=large workers=1024 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 53.520 ms total time for CUDA-warp with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.587 ms, kernel 52.435 ms, d2h 0.022 ms
+RUN machine=maple version=cuda-warp_shared dataset=large workers=32 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 420.162 ms total time for CUDA-warp_shared with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.598 ms, kernel 419.071 ms, d2h 0.024 ms
+RUN machine=maple version=cuda-warp_shared dataset=large workers=32 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 374.976 ms total time for CUDA-warp_shared with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.605 ms, kernel 373.881 ms, d2h 0.025 ms
+RUN machine=maple version=cuda-warp_shared dataset=large workers=32 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 371.657 ms total time for CUDA-warp_shared with 32 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.592 ms, kernel 370.568 ms, d2h 0.031 ms
+RUN machine=maple version=cuda-warp_shared dataset=large workers=64 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 110.974 ms total time for CUDA-warp_shared with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.587 ms, kernel 109.895 ms, d2h 0.026 ms
+RUN machine=maple version=cuda-warp_shared dataset=large workers=64 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 110.885 ms total time for CUDA-warp_shared with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.597 ms, kernel 109.818 ms, d2h 0.025 ms
+RUN machine=maple version=cuda-warp_shared dataset=large workers=64 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 110.965 ms total time for CUDA-warp_shared with 64 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.590 ms, kernel 109.899 ms, d2h 0.021 ms
+RUN machine=maple version=cuda-warp_shared dataset=large workers=128 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 39.839 ms total time for CUDA-warp_shared with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.599 ms, kernel 38.760 ms, d2h 0.027 ms
+RUN machine=maple version=cuda-warp_shared dataset=large workers=128 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 39.819 ms total time for CUDA-warp_shared with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.593 ms, kernel 38.750 ms, d2h 0.025 ms
+RUN machine=maple version=cuda-warp_shared dataset=large workers=128 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 39.803 ms total time for CUDA-warp_shared with 128 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.589 ms, kernel 38.741 ms, d2h 0.024 ms
+RUN machine=maple version=cuda-warp_shared dataset=large workers=256 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 16.545 ms total time for CUDA-warp_shared with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.591 ms, kernel 15.487 ms, d2h 0.021 ms
+RUN machine=maple version=cuda-warp_shared dataset=large workers=256 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 16.572 ms total time for CUDA-warp_shared with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.614 ms, kernel 15.476 ms, d2h 0.028 ms
+RUN machine=maple version=cuda-warp_shared dataset=large workers=256 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 16.512 ms total time for CUDA-warp_shared with 256 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.591 ms, kernel 15.441 ms, d2h 0.032 ms
+RUN machine=maple version=cuda-warp_shared dataset=large workers=512 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 9.565 ms total time for CUDA-warp_shared with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.603 ms, kernel 8.493 ms, d2h 0.021 ms
+RUN machine=maple version=cuda-warp_shared dataset=large workers=512 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 9.553 ms total time for CUDA-warp_shared with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.599 ms, kernel 8.490 ms, d2h 0.023 ms
+RUN machine=maple version=cuda-warp_shared dataset=large workers=512 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 9.586 ms total time for CUDA-warp_shared with 512 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.595 ms, kernel 8.480 ms, d2h 0.022 ms
+RUN machine=maple version=cuda-warp_shared dataset=large workers=1024 rep=1
+The 3-NN classifier for 3436 test instances and 61606 train instances required 9.140 ms total time for CUDA-warp_shared with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.597 ms, kernel 8.074 ms, d2h 0.020 ms
+RUN machine=maple version=cuda-warp_shared dataset=large workers=1024 rep=2
+The 3-NN classifier for 3436 test instances and 61606 train instances required 9.129 ms total time for CUDA-warp_shared with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.602 ms, kernel 8.058 ms, d2h 0.022 ms
+RUN machine=maple version=cuda-warp_shared dataset=large workers=1024 rep=3
+The 3-NN classifier for 3436 test instances and 61606 train instances required 9.135 ms total time for CUDA-warp_shared with 1024 threads per block on NVIDIA GeForce GTX 1080 Ti. Accuracy was 99.48%
+GPU breakdown: h2d 0.596 ms, kernel 8.063 ms, d2h 0.027 ms
+SWEEP DONE
