@@ -12,3 +12,7 @@
 Every parallel version was checked to give results identical to the serial version.
 
 Built for a graduate high-performance computing course at VCU (Fall 2026).
+
+## Third-party code
+
+`libarff/` (in both folders) is a third-party ARFF file parser included unmodified to read the datasets. It is not my code.
